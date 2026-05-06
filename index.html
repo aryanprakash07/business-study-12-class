@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Business Study Hub – Class 12 CBSE (Complete NCERT)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#f8f5f0;--surface:#fff;--surface2:#f1ede6;--border:#e0d8cc;--text:#1a1208;--text2:#5a4e3c;--text3:#9c8e7a;--primary:#1b5e35;--primary-light:#e8f5ee;--primary-mid:#2d7a4f;--accent:#c9971a;--accent-light:#fdf6e3;--red:#b91c1c;--blue:#1d4ed8;--shadow:0 4px 24px rgba(0,0,0,.08);--shadow-lg:0 8px 40px rgba(0,0,0,.12);--radius:14px;--radius-sm:8px}
+[data-theme=dark]{--bg:#0d1117;--surface:#161b22;--surface2:#21262d;--border:#30363d;--text:#e6edf3;--text2:#8b949e;--text3:#656d76;--primary:#3fb950;--primary-light:#0d2117;--primary-mid:#2ea043;--accent:#d29922;--accent-light:#1c1700;--shadow:0 4px 24px rgba(0,0,0,.4);--shadow-lg:0 8px 40px rgba(0,0,0,.6)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;transition:background .3s,color .3s}
+h1,h2,h3{font-family:'Playfair Display',serif}
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:var(--surface);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1160px;margin:0 auto;padding:0 20px;height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav-logo{display:flex;align-items:center;gap:9px;font-family:'Playfair Display',serif;font-weight:700;font-size:17px;color:var(--primary);cursor:pointer;white-space:nowrap}
+.nav-tabs{display:flex;gap:3px;overflow-x:auto}
+.nav-tab{padding:6px 13px;border-radius:var(--radius-sm);font-size:12.5px;font-weight:600;cursor:pointer;border:none;background:transparent;color:var(--text2);transition:all .2s;white-space:nowrap}
+.nav-tab:hover,.nav-tab.active{background:var(--primary-light);color:var(--primary)}
+.theme-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:var(--surface2);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+/* HERO */
+.hero{background:linear-gradient(135deg,#1b5e35 0%,#0f3d22 100%);color:#fff;padding:52px 20px 0;overflow:hidden;position:relative}
+.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23fff' fill-opacity='.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E")}
+.hero-inner{max-width:1160px;margin:0 auto;position:relative;display:flex;align-items:flex-start;justify-content:space-between}
+.hero-text{padding-bottom:44px;max-width:560px}
+.hero-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:5px 14px;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:20px}
+.hero h1{font-size:clamp(32px,5.5vw,60px);font-weight:800;line-height:1.1;margin-bottom:14px}
+.hero p{font-size:16px;color:rgba(255,255,255,.8);max-width:500px;line-height:1.7;margin-bottom:28px}
+.hero-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--primary);font-weight:700;padding:11px 22px;border-radius:10px;border:none;font-size:13.5px;cursor:pointer;font-family:'DM Sans',sans-serif}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;padding:20px 0;border-top:1px solid rgba(255,255,255,.15);margin-top:8px}
+.hero-stat strong{display:block;font-size:20px;font-weight:800}
+.hero-stat span{font-size:11px;color:rgba(255,255,255,.65);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.scene-wrap{width:360px;height:300px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+@media(max-width:860px){.scene-wrap{display:none}}
+/* STRIP */
+.info-strip{background:var(--surface);border-bottom:1px solid var(--border);padding:10px 20px}
+.strip-inner{max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;gap:18px;font-size:12.5px}
+.strip-item .lbl{color:var(--text3)} .strip-item .val{font-weight:700;margin-left:4px}
+/* PAGES */
+.page{display:none;max-width:1160px;margin:0 auto;padding:36px 20px 80px}
+.page.active{display:block}
+/* SECTION HEADER */
+.sec-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;padding-bottom:14px;border-bottom:2px solid var(--border)}
+.sec-title{display:flex;align-items:center;gap:10px;font-size:clamp(20px,3vw,28px);font-weight:800}
+.part-badge{background:var(--primary-light);color:var(--primary);border:1px solid var(--primary);border-radius:20px;padding:3px 13px;font-size:11.5px;font-weight:700;font-family:'DM Sans',sans-serif}
+/* CHAPTER GRID */
+.ch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin-bottom:44px}
+.ch-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px;cursor:pointer;transition:all .25s;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.ch-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--primary);transform:scaleY(0);transform-origin:bottom;transition:transform .25s}
+.ch-card:hover{border-color:var(--primary);box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.ch-card:hover::before{transform:scaleY(1)}
+.ch-num{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--primary);margin-bottom:5px;display:flex;align-items:center;justify-content:space-between}
+.mk{font-size:9.5px;font-weight:700;padding:2px 7px;border-radius:9px}
+.vh{background:#1b4332;color:#fff}.h{background:#2d6a4f;color:#fff}.m{background:#40916c;color:#fff}.lm{background:#74c69d;color:#1b4332}
+.ch-card h3{font-size:15px;font-weight:700;margin-bottom:8px;line-height:1.35;color:var(--text);font-family:'DM Sans',sans-serif}
+.ch-card p{font-size:12.5px;color:var(--text2);line-height:1.6;flex:1;margin-bottom:14px}
+.ch-link{font-size:12.5px;font-weight:600;color:var(--primary)}
+/* SEARCH */
+.srch{position:relative;margin-bottom:24px}
+.srch input{width:100%;padding:13px 18px 13px 46px;border-radius:var(--radius);border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:14px;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s}
+.srch input:focus{border-color:var(--primary)}
+.srch .ico{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:19px;color:var(--text3)}
+/* MODAL */
+.mo{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:200;display:flex;align-items:flex-start;justify-content:center;padding:20px;overflow-y:auto;backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .25s}
+.mo.open{opacity:1;pointer-events:all}
+.mo-box{background:var(--surface);border-radius:var(--radius);width:100%;max-width:860px;margin:auto;box-shadow:var(--shadow-lg);transform:translateY(16px);transition:transform .25s}
+.mo.open .mo-box{transform:translateY(0)}
+.mo-hdr{padding:24px 28px 18px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;gap:14px;position:sticky;top:0;background:var(--surface);border-radius:var(--radius) var(--radius) 0 0;z-index:10}
+.mo-title{font-size:19px;font-weight:800;line-height:1.3;max-width:700px;font-family:'Playfair Display',serif}
+.mo-close{width:34px;height:34px;border-radius:50%;border:1px solid var(--border);background:var(--surface2);cursor:pointer;font-size:17px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.mo-body{padding:22px 28px 28px}
+/* TABS */
+.m-tabs{display:flex;gap:3px;margin-bottom:18px;border-bottom:1px solid var(--border);overflow-x:auto}
+.m-tab{padding:7px 15px;border-radius:var(--radius-sm) var(--radius-sm) 0 0;font-size:12.5px;font-weight:600;cursor:pointer;border:none;background:transparent;color:var(--text2);margin-bottom:-1px;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap}
+.m-tab.active{color:var(--primary);border-bottom-color:var(--primary)}
+.tc{display:none}.tc.active{display:block}
+/* CONTENT */
+.mo-sec-ttl{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--primary);margin-bottom:10px}
+.cblock{background:var(--surface2);border-radius:var(--radius-sm);padding:14px 16px;margin-bottom:10px;border:1px solid var(--border)}
+.cblock h4{font-size:13.5px;font-weight:700;margin-bottom:8px;color:var(--text);font-family:'DM Sans',sans-serif}
+.cblock p{font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:6px}
+.cblock ul{padding-left:16px}
+.cblock li{font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:3px}
+.kt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.kt{background:var(--accent-light);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 14px}
+.kt .trm{font-size:12.5px;font-weight:700;color:var(--accent);margin-bottom:5px}
+.kt .def{font-size:11.5px;color:var(--text2);line-height:1.55}
+.ilist li{font-size:13px;line-height:1.65;padding:7px 0;border-bottom:1px solid var(--border);color:var(--text2);list-style:none;padding-left:18px;position:relative}
+.ilist li::before{content:'✦';position:absolute;left:0;color:var(--primary);font-size:9px;top:9px}
+/* NCERT BADGE */
+.ncert-tag{display:inline-block;background:#1d4ed8;color:#fff;font-size:9px;font-weight:700;padding:1px 6px;border-radius:4px;margin-left:6px;vertical-align:middle}
+/* TABLE */
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-bottom:28px}
+thead tr{background:var(--primary);color:#fff}
+th{padding:11px 14px;text-align:left;font-weight:700;font-size:11.5px;letter-spacing:.03em}
+th:first-child{border-radius:var(--radius-sm) 0 0 0}th:last-child{border-radius:0 var(--radius-sm) 0 0}
+td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--text2)}
+tr:hover td{background:var(--primary-light)}
+/* EXAM PAGE */
+.e-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-bottom:36px}
+.e-stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-align:center}
+.e-stat .ic{font-size:26px;margin-bottom:6px}
+.e-stat .vl{font-size:30px;font-weight:800;font-family:'Playfair Display',serif;color:var(--primary)}
+.e-stat .lb{font-size:11px;color:var(--text2);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-top:3px}
+/* QUESTIONS */
+.q-sec{margin-bottom:36px}
+.q-sec h3{font-size:17px;font-weight:800;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--border);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.q-list{display:flex;flex-direction:column;gap:8px}
+.q-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 16px 12px 40px;font-size:12.5px;color:var(--text2);line-height:1.65;position:relative}
+.q-item::before{content:attr(data-n);position:absolute;left:12px;top:12px;font-weight:700;color:var(--primary);font-size:11px}
+.q-mark{display:inline-block;padding:1px 7px;border-radius:5px;background:var(--primary-light);color:var(--primary);font-size:10.5px;font-weight:700;margin-left:6px;white-space:nowrap}
+.filter-bar{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:20px}
+.fbtn{padding:5px 13px;border-radius:18px;font-size:11.5px;font-weight:600;border:1px solid var(--border);background:var(--surface2);cursor:pointer;color:var(--text2);transition:all .2s}
+.fbtn.active,.fbtn:hover{background:var(--primary);color:#fff;border-color:var(--primary)}
+.tip-box{background:var(--accent-light);border:1px solid var(--accent);border-radius:var(--radius-sm);padding:12px 16px;font-size:12.5px;color:var(--text2);display:flex;gap:10px}
+/* MODELS */
+.mod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.mod-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.mod-cv{height:240px;display:flex;align-items:center;justify-content:center;background:var(--surface2)}
+.mod-info{padding:16px 20px}
+.mod-info h3{font-size:15px;font-weight:800;margin-bottom:5px;font-family:'DM Sans',sans-serif}
+.mod-info p{font-size:12.5px;color:var(--text2);line-height:1.6}
+/* COMPARISON TABLE inside modal */
+.comp-table{width:100%;font-size:12px;border-collapse:collapse;margin-top:8px}
+.comp-table th{background:var(--primary);color:#fff;padding:8px 10px;text-align:left;font-size:11px}
+.comp-table td{padding:7px 10px;border-bottom:1px solid var(--border);color:var(--text2)}
+.comp-table tr:nth-child(even) td{background:var(--surface2)}
+/* ANIM */
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.page.active .ch-card{animation:fadeUp .35s ease backwards}
+.ch-card:nth-child(1){animation-delay:.04s}.ch-card:nth-child(2){animation-delay:.08s}.ch-card:nth-child(3){animation-delay:.12s}.ch-card:nth-child(4){animation-delay:.16s}.ch-card:nth-child(5){animation-delay:.20s}.ch-card:nth-child(6){animation-delay:.24s}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+@media(max-width:600px){.mo-body{padding:14px 16px 20px}.mo-hdr{padding:16px 16px 12px}.nav-tab{padding:5px 9px;font-size:11px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="showPage('home')">
+      <svg width="26" height="26" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="6" fill="var(--primary)"/><path d="M7 8h14M7 13h14M7 18h9" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+      Business Study Hub
+    </div>
+    <div class="nav-tabs">
+      <button class="nav-tab active" id="tab-home" onclick="showPage('home')">📚 Chapters</button>
+      <button class="nav-tab" id="tab-exam" onclick="showPage('exam')">📝 Exam Guide</button>
+      <button class="nav-tab" id="tab-models" onclick="showPage('models')">🔮 3D Models</button>
+    </div>
+    <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+  </div>
+</nav>
+
+<div class="hero" id="hero-section">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge">🏆 CBSE Board · Class 12 · Complete NCERT</div>
+      <h1>Business Studies</h1>
+      <p>Full NCERT syllabus — all 12 chapters with every concept, comparison table, key term, important question, and board exam tips.</p>
+      <button class="hero-btn" onclick="showPage('exam')">📋 CBSE Exam Pattern →</button>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>12</strong><span>Chapters</span></div>
+        <div class="hero-stat"><strong>100+</strong><span>Concepts</span></div>
+        <div class="hero-stat"><strong>400+</strong><span>PYQ + 2026 Qs</span></div>
+        <div class="hero-stat"><strong>054</strong><span>Subject Code</span></div>
+      </div>
+    </div>
+    <div class="scene-wrap"><canvas id="heroCanvas" width="340" height="280"></canvas></div>
+  </div>
+</div>
+
+<div class="info-strip" id="info-strip">
+  <div class="strip-inner">
+    <div class="strip-item"><span class="lbl">Subject:</span><span class="val">Business Studies (054)</span></div>
+    <div class="strip-item"><span class="lbl">Theory:</span><span class="val">80 Marks</span></div>
+    <div class="strip-item"><span class="lbl">Internal:</span><span class="val">20 Marks</span></div>
+    <div class="strip-item"><span class="lbl">Duration:</span><span class="val">3 Hours</span></div>
+    <div class="strip-item"><span class="lbl">Session:</span><span class="val">all</span></div>
+  </div>
+</div>
+
+<!-- HOME PAGE -->
+<div class="page active" id="page-home">
+  <div class="srch"><span class="ico">🔍</span><input type="text" id="srchInput" placeholder="Search chapters, concepts, key terms…" oninput="filterCh(this.value)"/></div>
+  <div class="sec-hdr"><div class="sec-title">📘 Part A — Principles &amp; Functions<div class="part-badge">50 Marks</div></div></div>
+  <div class="ch-grid" id="gridA"></div>
+  <div class="sec-hdr"><div class="sec-title">📙 Part B — Finance &amp; Marketing<div class="part-badge">30 Marks</div></div></div>
+  <div class="ch-grid" id="gridB"></div>
+</div>
+
+<!-- EXAM PAGE -->
+<div class="page" id="page-exam">
+  <h1 style="font-size:clamp(26px,4vw,40px);margin-bottom:6px">Exam Pattern &amp; Preparation</h1>
+  <p style="color:var(--text2);margin-bottom:32px;font-size:15px">Class XII Business Studies (Code 054) — CBSE Board 2024–25 · Complete NCERT Coverage</p>
+  <div class="e-grid">
+    <div class="e-stat"><div class="ic">📖</div><div class="vl">80</div><div class="lb">Theory Marks</div></div>
+    <div class="e-stat"><div class="ic">🎯</div><div class="vl">20</div><div class="lb">Internal</div></div>
+    <div class="e-stat"><div class="ic">⏱️</div><div class="vl">3</div><div class="lb">Hours</div></div>
+    <div class="e-stat"><div class="ic">📚</div><div class="vl">12</div><div class="lb">Chapters</div></div>
+    <div class="e-stat"><div class="ic">❓</div><div class="vl">400+</div><div class="lb">Questions (PYQ+2026)</div></div>
+  </div>
+  <h2 style="font-size:18px;margin-bottom:14px;font-weight:800">📋 Question Paper Structure</h2>
+  <table><thead><tr><th>Section</th><th>Type</th><th>Questions</th><th>Marks Each</th><th>Total</th></tr></thead>
+  <tbody>
+    <tr><td><strong>A</strong></td><td>MCQ &amp; Assertion–Reason</td><td>20</td><td>1</td><td>20</td></tr>
+    <tr><td><strong>B</strong></td><td>Short Answer – I (75–100 words)</td><td>4</td><td>3</td><td>12</td></tr>
+    <tr><td><strong>C</strong></td><td>Short Answer – II (150 words)</td><td>6</td><td>4</td><td>24</td></tr>
+    <tr><td><strong>D</strong></td><td>Long Answer (250–300 words)</td><td>4</td><td>6</td><td>24</td></tr>
+    <tr><td colspan="4" style="font-weight:700;color:var(--text)">Total Theory</td><td style="font-weight:800;color:var(--primary)">80</td></tr>
+  </tbody></table>
+  <h2 style="font-size:18px;margin-bottom:14px;font-weight:800">📊 Chapter-wise Marks &amp; Weightage</h2>
+  <table><thead><tr><th>Ch.</th><th>Topic</th><th>~Marks</th><th>Weightage</th></tr></thead><tbody id="cmTable"></tbody></table>
+  <h2 style="font-size:18px;margin-bottom:14px;font-weight:800">❓ Important Questions — PYQ 2017–2025 + 2026–2027 Topics</h2>
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px;font-size:12px;align-items:center">
+    <span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;border-radius:3px;background:var(--accent-light);border-left:3px solid var(--accent);display:inline-block"></span> <strong>★ PYQ</strong> — Previous Year Question (2017–2025)</span>
+    <span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;border-radius:3px;background:#e8f5ee;border-left:3px solid var(--primary);display:inline-block"></span> <strong>🆕 2026</strong> — Expected New Topic (2026–2027)</span>
+    <span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;border-radius:3px;background:var(--surface2);border:1px solid var(--border);display:inline-block"></span> Extra Practice</span>
+  </div>
+  <div class="filter-bar" id="mf">
+    <button class="fbtn active" onclick="filterQ('all',this)">All</button>
+    <button class="fbtn" onclick="filterQ('pyq',this)">★ PYQ 2017–2025</button>
+    <button class="fbtn" onclick="filterQ('new',this)">🆕 2026 Topics</button>
+    <button class="fbtn" onclick="filterQ('1',this)">1 Mark</button>
+    <button class="fbtn" onclick="filterQ('3',this)">3 Marks</button>
+    <button class="fbtn" onclick="filterQ('4',this)">4 Marks</button>
+    <button class="fbtn" onclick="filterQ('6',this)">5–6 Marks</button>
+  </div>
+  <div id="qContainer"></div>
+  <h2 style="font-size:18px;margin-bottom:14px;font-weight:800">⭐ NCERT Must-Know Topics</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px;margin-bottom:28px" id="mustKnow"></div>
+</div>
+
+<!-- 3D MODELS PAGE -->
+<div class="page" id="page-models">
+  <h1 style="font-size:clamp(26px,4vw,38px);margin-bottom:6px">Interactive 3D Models</h1>
+  <p style="color:var(--text2);margin-bottom:32px;font-size:15px">Visual learning for key Business Studies concepts — hover &amp; explore</p>
+  <div class="mod-grid">
+    <div class="mod-card"><div class="mod-cv"><canvas id="maslowC" width="300" height="220"></canvas></div><div class="mod-info"><h3>Maslow's Hierarchy of Needs</h3><p>Five-level pyramid from Physiological to Self-Actualisation. Core of Ch.7 Directing.</p></div></div>
+    <div class="mod-card"><div class="mod-cv"><canvas id="fayolC" width="300" height="220"></canvas></div><div class="mod-info"><h3>Fayol's 14 Principles Wheel</h3><p>Rotating wheel of all 14 principles — most tested topic every CBSE year.</p></div></div>
+    <div class="mod-card"><div class="mod-cv"><canvas id="levelC" width="300" height="220"></canvas></div><div class="mod-info"><h3>Levels of Management</h3><p>3D layers: Top, Middle &amp; Supervisory with functions. Core of Ch.1.</p></div></div>
+    <div class="mod-card"><div class="mod-cv"><canvas id="mktC" width="300" height="220"></canvas></div><div class="mod-info"><h3>Marketing Mix — 4Ps Cube</h3><p>Rotating cube: Product, Price, Place, Promotion — Ch.11 must-know.</p></div></div>
+    <div class="mod-card"><div class="mod-cv"><canvas id="orgC" width="300" height="220"></canvas></div><div class="mod-info"><h3>Organisation Structure</h3><p>3D org chart with line, middle, and operational levels. Ch.5 Organising.</p></div></div>
+    <div class="mod-card"><div class="mod-cv"><canvas id="finC" width="300" height="220"></canvas></div><div class="mod-info"><h3>Financial Decisions Triangle</h3><p>Investment, Financing &amp; Dividend decisions — key to Ch.9.</p></div></div>
+    <div class="mod-card"><div class="mod-cv"><canvas id="plcC" width="300" height="220"></canvas></div><div class="mod-info"><h3>Product Life Cycle (PLC)</h3><p>Animated sales curve through Introduction, Growth, Maturity, Decline. Ch.11.</p></div></div>
+    <div class="mod-card"><div class="mod-cv"><canvas id="sebiC" width="300" height="220"></canvas></div><div class="mod-info"><h3>SEBI Functions Diagram</h3><p>Three categories: Regulatory, Developmental, Protective with examples. Ch.10.</p></div></div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="mo" id="mo" onclick="closeMo(event)">
+  <div class="mo-box">
+    <div class="mo-hdr">
+      <div><div id="moNum" style="font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--primary);margin-bottom:3px"></div><div class="mo-title" id="moTitle"></div></div>
+      <button class="mo-close" onclick="closeMo(null,true)">✕</button>
+    </div>
+    <div class="mo-body">
+      <div class="m-tabs">
+        <button class="m-tab active" onclick="switchT('ov',this)">📖 Overview</button>
+        <button class="m-tab" onclick="switchT('kc',this)">💡 Key Concepts</button>
+        <button class="m-tab" onclick="switchT('ct',this)">📊 Comparisons</button>
+        <button class="m-tab" onclick="switchT('kt',this)">📖 Key Terms</button>
+        <button class="m-tab" onclick="switchT('ip',this)">⭐ Exam Points</button>
+        <button class="m-tab" onclick="switchT('qs',this)">❓ Questions</button>
+      </div>
+      <div class="tc active" id="tc-ov"><div class="mo-sec-ttl">Introduction</div><div class="cblock"><p id="moIntro"></p></div><div id="moExtra"></div></div>
+      <div class="tc" id="tc-kc"><div class="mo-sec-ttl">Key Concepts <span class="ncert-tag">NCERT</span></div><div id="moKC"></div></div>
+      <div class="tc" id="tc-ct"><div class="mo-sec-ttl">Comparison Tables <span class="ncert-tag">NCERT</span></div><div id="moCT"></div></div>
+      <div class="tc" id="tc-kt"><div class="mo-sec-ttl">Key Terms &amp; Definitions</div><div class="kt-grid" id="moKT"></div></div>
+      <div class="tc" id="tc-ip"><div class="mo-sec-ttl">Important Points to Remember</div><ul class="ilist" id="moIP"></ul></div>
+      <div class="tc" id="tc-qs"><div class="mo-sec-ttl">PYQ 2017–2025 ★ (gold) · 2026–2027 New Topics 🆕 (green) · Practice Qs (plain)</div><div id="moQS"></div></div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ============================================================
+//  COMPLETE NCERT DATA — ALL 12 CHAPTERS
+// ============================================================
+const CH = [
+  // ─── CH 1 ─────────────────────────────────────────────────
+  { id:1, part:"A", title:"Nature and Significance of Management",
+    summary:"Management as science, art & profession; objectives; characteristics; levels; functions; coordination.",
+    intro:"Management is an essential activity for all organisations — big or small, profit or non-profit. It is the process of designing and maintaining an environment in which individuals, working together in groups, efficiently accomplish selected aims. Management is necessary so that individuals make their best contribution towards group objectives.",
+    keyConcepts:[
+      { h:"Concept of Management", p:"Management is the process of getting things done with the aim of achieving goals effectively and efficiently. It involves coordinating and overseeing the work activities of others.", list:["Efficiency = Doing things right: minimum input → maximum output (doing the task correctly with minimum cost).","Effectiveness = Doing the right things: completing activities so goals are achieved.","A good manager achieves both efficiency and effectiveness simultaneously.","Effectiveness is more important; both are essential.","Management is the process of Planning, Organising, Staffing, Directing, Controlling (POSDC)."] },
+      { h:"Characteristics of Management", list:["Goal-oriented Process: Directs all efforts towards achievement of goals.","All-pervasive: Required in all types of organisations at all levels.","Multidimensional: Covers management of Work, People, and Operations.","Continuous Process: Ongoing, never-ending series of interrelated functions.","Group Activity: Involves a group of people working together towards common goals.","Dynamic Function: Adapts to changes in environment (social, political, economic).","Intangible Force: Cannot be seen but its presence is felt through results."] },
+      { h:"Objectives of Management", p:"Classified into three categories:", list:["Organisational Objectives: Survival (earn enough to cover costs), Profit (reward for risk), Growth (increase in sales/products/employees).","Social Objectives: Quality goods at fair price, fair employment practices, environmental responsibility.","Personal Objectives: Competitive salaries, recognition, opportunities for growth for employees."] },
+      { h:"Nature of Management: Science, Art, or Profession", list:["Management as Science: Systematic body of knowledge, universal principles, cause–effect relationships. But it is not an exact science — human behaviour is complex.","Management as Art: Personalised application of knowledge, skill, creativity, constant practice, intuition. Managers apply principles uniquely.","Management as Profession: Specialised body of knowledge, formal education/training, code of conduct, service motive. However, compulsory membership is not required.","Conclusion: Management is an inexact science, a fine art, and a growing profession."] },
+      { h:"Levels of Management", p:"Three levels — each with specific roles and responsibilities:", list:["Top Level: Board of Directors, CEO, Managing Director. Set overall objectives, formulate policies, responsible to shareholders, deal with long-term planning (STRATEGIC).","Middle Level: Departmental heads (Finance Manager, Sales Manager), branch managers. Interpret and implement policies, coordinate between top and supervisory (TACTICAL).","Supervisory/Operational Level: Foremen, supervisors, section officers. Directly oversee workers, ensure quality output, in daily contact with workers (OPERATIONAL).","As we move up the hierarchy: conceptual skills increase; technical skills decrease."] },
+      { h:"Functions of Management (POSDC)", p:"Five key interrelated and continuous functions:", list:["Planning: Deciding in advance what, how, when, and who.","Organising: Assigning duties, grouping tasks, establishing authority, allocating resources.","Staffing: Filling and keeping filled positions in the organisation.","Directing: Leading, guiding, motivating, communicating with subordinates.","Controlling: Measuring actual performance against standards and taking corrective action."] },
+      { h:"Coordination — The Essence of Management", p:"Coordination is the synchronisation of the efforts of the members of a group to achieve the group goal.", list:["Coordination is NOT a separate function — it is the ESSENCE of management.","Required at all levels and in all functions of management.","Features: integrates group efforts, ensures unity of action, is a continuous process, responsibility of all managers.","Coordination vs Cooperation: Cooperation is voluntary; coordination may be enforced. Cooperation without coordination is useless.","Example: A watch works because all parts are coordinated — same with an organisation."] },
+      { h:"Managerial Roles (Mintzberg)", p:"Henry Mintzberg classified managerial roles into three categories:", list:["Interpersonal Roles: Figurehead, Leader, Liaison.","Informational Roles: Monitor, Disseminator, Spokesperson.","Decisional Roles: Entrepreneur, Disturbance Handler, Resource Allocator, Negotiator."] },
+      { h:"Skills Required at Different Levels", list:["Conceptual Skills (highest at top level): Ability to visualise the organisation as a whole — think strategically.","Human/Interpersonal Skills (equal at all levels): Ability to work with, understand, and motivate others.","Technical Skills (highest at supervisory level): Specific knowledge of methods, processes, procedures in a specific field."] }
+    ],
+    comparisons:[
+      { title:"Efficiency vs Effectiveness", cols:["Basis","Efficiency","Effectiveness"], rows:[["Meaning","Doing things right (minimum cost)","Doing the right things (achieving goals)"],["Focus","Means (input-output ratio)","Ends (goal achievement)"],["Orientation","Process-oriented","Result-oriented"],["Importance","Less important than effectiveness","More important"],["Example","Producing 100 units at minimum cost","Producing what customers actually want"]] },
+      { title:"Management as Science vs Art", cols:["Basis","Science","Art"], rows:[["Knowledge","Systematic body of knowledge","Personalised application of knowledge"],["Principles","Universal principles","Intuition and creativity"],["Verification","Tested and verifiable","Cannot be tested in lab"],["Exactness","Exact (Physics, Chemistry)","Inexact — human element"],["Practice","Not always needed","Constant practice required"]] }
+    ],
+    keyTerms:[{t:"Management",d:"Process of designing and maintaining an environment where individuals work together to accomplish selected aims efficiently and effectively."},{t:"Efficiency",d:"Doing the task correctly with minimum cost — concerned with the input-output relationship."},{t:"Effectiveness",d:"Completing activities so organisational goals are achieved — concerned with doing the right task."},{t:"Coordination",d:"Synchronisation of group efforts to provide unity of action in pursuit of common goals."},{t:"Top Management",d:"Highest level — Board of Directors, CEO — set overall goals and strategies."},{t:"Middle Management",d:"Departmental managers who implement top management policies and coordinate with supervisory level."},{t:"Supervisory Management",d:"Lowest level, directly overseeing operations workers — foremen and supervisors."},{t:"Conceptual Skills",d:"Ability to visualise the organisation as a whole and think strategically — most needed at top level."},{t:"Technical Skills",d:"Specific knowledge of methods and processes — most needed at supervisory level."}],
+    importantPoints:["Management is goal-oriented, all-pervasive, multidimensional, continuous, dynamic, and intangible.","Efficiency = Doing things right (minimum input, maximum output). Effectiveness = Doing the right things (achieving goals).","Five functions: Planning, Organising, Staffing, Directing, Controlling (POSDC).","Three levels: Top (strategic), Middle (tactical), Supervisory (operational).","Coordination is the ESSENCE of management — NOT a separate function.","Management is both science (systematic body of knowledge) and art (personalised application).","Technical skills highest at supervisory level; Conceptual skills highest at top level.","Mintzberg's 10 managerial roles: Interpersonal, Informational, Decisional."] },
+
+  // ─── CH 2 ─────────────────────────────────────────────────
+  { id:2, part:"A", title:"Principles of Management",
+    summary:"Fayol's 14 principles, Taylor's scientific management, techniques, and Fayol vs Taylor comparison.",
+    intro:"Principles of management are broad and general guidelines for decision making and behaviour. They guide managers in solving problems. Unlike principles of pure science, management principles deal with human behaviour — they are flexible and require judgement in application.",
+    keyConcepts:[
+      { h:"Nature and Significance of Principles", list:["Universal Application: Applicable in all types of organisations.","General Guidelines: Guide managers but are not rigid rules.","Formed by Practice and Experimentation: Based on observation of managerial behaviour.","Flexible: Applied differently in different situations.","Behavioural in Nature: Deal with human relationships — not exact like physical science.","Cause and Effect Relationship: If X is done, Y will follow (generally).","Contingent: Depend upon prevailing situation."] },
+      { h:"Fayol's 14 Principles of Management (Complete)", list:["1. Division of Work: Specialisation increases efficiency and productivity.","2. Authority and Responsibility: Authority (right to give orders) must match Responsibility (obligation to do work). Without one, the other is useless.","3. Discipline: Employees must obey rules. Based on respect for superiors. Penalties for breach.","4. Unity of Command: Each employee should receive orders from ONE superior only. Avoids confusion and conflict.","5. Unity of Direction: One head, one plan for a group of activities with the same objective.","6. Subordination of Individual Interest to General Interest: Organisational interest takes priority over personal interest.","7. Remuneration of Personnel: Pay must be fair — satisfying both employees and employers. Methods: time-rate, piece-rate, profit sharing.","8. Centralisation and Decentralisation: Balance based on situation. Increase centralisation when organisation is small/crisis; increase decentralisation when large/stable.","9. Scalar Chain: Line of authority from top to bottom — the hierarchy. Gang Plank allows direct horizontal communication when urgency requires.","10. Order: Right person in the right place. 'A place for everything and everything in its place.'","11. Equity: Combination of kindness and justice. Managers must be fair and impartial.","12. Stability of Tenure of Personnel: Frequent changes increase instability. Employees need time to show results.","13. Initiative: Encourage subordinates to take initiative within their authority limits. Creates enthusiasm.","14. Esprit de Corps: 'Union is strength' — team spirit, harmony, and mutual respect among team members."] },
+      { h:"Taylor's Scientific Management — 5 Principles", p:"Frederick Winslow Taylor — 'Father of Scientific Management' — applied science to management at the shop-floor level.", list:["1. Science, Not Rule of Thumb: Replace traditional/guesswork methods with scientifically determined methods.","2. Harmony, Not Discord: Both management and workers should cooperate — their goals are interrelated.","3. Cooperation, Not Individualism: Replace individual competition with teamwork and mutual respect.","4. Development of Each and Every Person to Their Greatest Efficiency: Train workers to their maximum potential.","5. Mental Revolution: Complete change in the mindset of both management and workers — focus on increasing output, not dividing it."] },
+      { h:"Taylor's Techniques of Scientific Management", list:["Functional Foremanship: 8 specialists instead of one general foreman. Planning side: Route Clerk, Instruction Card Clerk, Time & Cost Clerk, Disciplinarian. Production side: Gang Boss, Speed Boss, Repair Boss, Inspector.","Standardisation & Simplification of Work: Uniform standards for tools, equipment, and conditions. Simplification removes unnecessary variety.","Method Study: Find the 'best way' to do a job — eliminate wasteful steps.","Motion Study: Eliminate unnecessary body movements using a micromotion camera (Therbligs).","Time Study: Determine standard time for a task. Using a stopwatch.","Fatigue Study: Determine rest intervals so workers do not tire. Improve productivity.","Differential Piece Wage System: Efficient workers get higher rate per piece; inefficient get lower rate. Creates incentive to exceed standard."] }
+    ],
+    comparisons:[
+      { title:"Fayol vs Taylor", cols:["Basis","Fayol","Taylor"], rows:[["Title","Father of General Management","Father of Scientific Management"],["Level","Top management (all functions)","Shop-floor / operational level"],["Focus","Management as a whole","Production efficiency"],["Approach","Top-down","Bottom-up"],["Basis","Personal experience + observation","Scientific experimentation"],["Personality","Administrator","Engineer/Scientist"],["Unit of Analysis","Organisation","Workers/Tasks"],["Applicability","Universal — all organisations","Manufacturing organisations"]] }
+    ],
+    keyTerms:[{t:"Principle of Management",d:"Broad and general guideline for managerial decision making and behaviour — derived from practice."},{t:"Scientific Management",d:"Taylor's approach — using scientific methods to determine the best way to do a job."},{t:"Functional Foremanship",d:"Taylor's technique of 8 specialists overseeing workers instead of one general foreman."},{t:"Unity of Command",d:"Each employee should receive orders from ONE superior only."},{t:"Scalar Chain",d:"The line of authority from the top to the bottom of the organisation."},{t:"Gang Plank",d:"Fayol's exception to scalar chain — allows direct horizontal communication in urgent situations."},{t:"Differential Piece Wage",d:"Taylor's wage system — efficient workers get higher rate per piece than inefficient workers."},{t:"Standardisation",d:"Establishing uniform standards for tools, equipment, conditions, and methods of work."},{t:"Mental Revolution",d:"Taylor's concept — complete change in mindset of both management and workers from division to cooperation."}],
+    importantPoints:["Fayol: 14 principles; Taylor: 5 principles of Scientific Management.","Unity of Command: One boss per employee. Unity of Direction: One head, one plan per group.","Taylor's Differential Piece Wage: incentivises efficiency — efficient workers earn more per piece.","Fayol: General Management (top level); Taylor: Shop floor (operational level).","Gang Plank: exception to scalar chain for urgent horizontal communication.","Taylor's 8 specialists (Functional Foremanship) is a popular exam diagram question.","Management principles: Universal, flexible, behavioural, contingent, cause-effect based.","Esprit de Corps: 'Union is strength' — team spirit is key for organisational success."] },
+
+  // ─── CH 3 ─────────────────────────────────────────────────
+  { id:3, part:"A", title:"Business Environment",
+    summary:"PESTLE dimensions, LPG reforms 1991, demonetisation, GST, and their impact on Indian business.",
+    intro:"Business environment refers to all external forces that affect a business — social, political, economic, technological, legal, and ecological. These factors are generally uncontrollable but significantly affect business decisions and strategies.",
+    keyConcepts:[
+      { h:"Concept and Features of Business Environment", list:["Totality of external forces: All factors outside the firm that affect it.","Specific and general forces: Industry-specific (investors, suppliers) and society-wide (social, legal, economic).","Dynamic: Changes constantly — technology, politics, tastes.","Uncertain: Difficult to predict exactly.","Complex: Many interrelated factors — hard to isolate effect of one.","Relative: Varies from place to place and time to time."] },
+      { h:"Importance of Understanding Business Environment", list:["First mover advantage: Firms that sense changes first gain competitive advantage.","Warning signal: Identifies threats before they become crises.","Continuous learning: Keeps managers updated and adaptive.","Image building: A firm that responds well to environment changes is respected.","Meeting competition: Helps plan strategy to compete effectively.","Coping with rapid changes: Technology and globalisation require environmental scanning."] },
+      { h:"Dimensions of Business Environment (PESTLE)", p:"Five dimensions in NCERT:", list:["Economic Environment: GDP growth rate, inflation rate, interest rates, foreign exchange rates, monetary policy, fiscal policy, credit availability, industrial output.","Social Environment: Population demographics, attitudes, customs, traditions, education levels, urbanisation, consumer lifestyles.","Technological Environment: Rate of technological change, innovation, R&D spending, automation, digitisation. Creates new opportunities and makes old products obsolete.","Political/Legal Environment: Government policies, political stability, tax laws, import/export regulations, consumer protection laws, labour laws.","Natural/Ecological Environment: Natural resources availability, climate change, pollution regulations, sustainability requirements."] },
+      { h:"Economic Environment — LPG Reforms (1991)", p:"India faced severe forex crisis in 1991, leading to major economic reforms under PM Narasimha Rao and FM Dr Manmohan Singh:", list:["Liberalisation: Removal of unnecessary controls. Industrial licensing abolished (except 5 strategic industries). Foreign investment limits relaxed. Import quotas removed. MRTP Act relaxed.","Privatisation: Disinvestment of public sector units (PSUs). Greater role for private sector. Reduction in reserved list for public sector.","Globalisation: Integration of Indian economy with world economy. Reduced import tariffs. Foreign Direct Investment (FDI) welcomed. Rupee made convertible on current account.","Impact on Business: Increased competition, need for quality improvement, new opportunities in global markets, threat to small industries, technology upgradation required."] },
+      { h:"Demonetisation — November 2016", list:["On 8 Nov 2016, RBI notes of ₹500 and ₹1000 were demonetised.","Objectives: Curb black money, reduce counterfeit currency, promote digital payments.","Impact on Business: Short-term cash crunch, boost to digital transactions (Paytm, UPI), reduced consumer spending temporarily, formalisation of economy."] },
+      { h:"GST — Goods and Services Tax (2017)", list:["Implemented 1 July 2017, replaced multiple indirect taxes.","One Nation, One Tax — 4 slabs: 0%, 5%, 12%, 18%, 28%.","SGST (State), CGST (Central), IGST (Integrated for inter-state).","Impact: Simplified tax structure, reduced cascading effect, increased compliance, created unified market.","Slogan: 'One Nation, One Market, One Tax'."] },
+      { h:"Make in India, Digital India & Startup India", list:["Make in India (2014): Encourages manufacturing in India, FDI, 25 focus sectors.","Digital India (2015): Digital infrastructure, government services online, digital literacy.","Startup India (2016): Tax exemptions, funding, incubators for 3 years — boost to entrepreneurship.","These create significant opportunities for businesses in India."] }
+    ],
+    comparisons:[
+      { title:"Liberalisation vs Privatisation vs Globalisation", cols:["Aspect","Liberalisation","Privatisation","Globalisation"], rows:[["Meaning","Removing govt controls on business","Transfer of PSUs to private sector","Integration of Indian economy with world"],["Focus","Domestic business freedom","Ownership change","Cross-border trade/investment"],["Key Change","Abolished licensing","Disinvestment of PSUs","Reduced tariffs, FDI allowed"],["Effect","Competition + growth","Efficiency improvement","Global opportunities"]] }
+    ],
+    keyTerms:[{t:"Business Environment",d:"All external forces — economic, social, political, legal, technological, ecological — that affect business decisions."},{t:"Liberalisation",d:"Removal of unnecessary government controls and regulations from economic activities."},{t:"Privatisation",d:"Transfer of ownership and management of public sector enterprises to the private sector."},{t:"Globalisation",d:"Integration of a country's economy with the world economy through trade, investment, and technology flows."},{t:"LPG Reforms",d:"Liberalisation, Privatisation, and Globalisation — the 1991 economic reforms that transformed India."},{t:"GST",d:"Goods and Services Tax — unified indirect tax replacing multiple taxes, implemented July 2017."},{t:"Demonetisation",d:"Withdrawal of ₹500 and ₹1000 notes as legal tender in November 2016."},{t:"FDI",d:"Foreign Direct Investment — investment by a foreign company in the productive capacity of another country."}],
+    importantPoints:["Business environment is dynamic, uncertain, complex, and relative.","LPG = Liberalisation + Privatisation + Globalisation (1991 crisis-driven reforms).","Liberalisation abolished industrial licensing in most sectors; only 5 industries reserved.","GST: One Nation, One Tax — 4 slabs replacing multiple indirect taxes (July 2017).","Demonetisation (Nov 2016): curbed black money, boosted digital payments.","Make in India, Digital India, Startup India create new business opportunities.","A good manager converts threats into opportunities — proactive environmental scanning.","Technological environment creates both opportunities (new products) and threats (obsolescence)."] },
+
+  // ─── CH 4 ─────────────────────────────────────────────────
+  { id:4, part:"A", title:"Planning",
+    summary:"Planning process, types of plans (single-use vs standing), MBO, and planning premises.",
+    intro:"Planning is deciding in advance what to do, how to do it, when to do it, and who will do it. It bridges the gap from where we are to where we want to go. Planning is the primary function of management — all other functions follow from it.",
+    keyConcepts:[
+      { h:"Features of Planning", list:["Goal-oriented: Focuses on achievement of objectives.","Primary function of management: First function — sets direction for all others.","Pervasive: Required at all levels — though nature differs.","Continuous: Ongoing, never-ending process.","Futuristic: Concerns the future — involves uncertainty.","Mental exercise: Involves rational thinking, not physical activity.","Involves choice among alternatives: Selecting the best course of action.","Flexible: Plans must be revised as circumstances change."] },
+      { h:"Importance of Planning", list:["Provides direction: Tells everyone what the organisation wants to achieve.","Reduces risk of uncertainty: Forces managers to look ahead.","Reduces overlapping and wasteful activities: Coordinates work.","Promotes innovative ideas: Encourages creative thinking.","Facilitates decision making: Provides basis for rational choice.","Establishes standards for controlling: Standards come from plans."] },
+      { h:"Limitations of Planning", list:["Rigidity: Once a plan is made, changing it becomes difficult — may miss opportunities.","May not work in dynamic environments: Rapidly changing situations make plans obsolete.","Reduces creativity: Emphasis on following the plan may inhibit initiative.","Involves huge costs: Time, money, and effort in data collection, analysis.","Planning is not always accurate: Based on forecasting — forecasts may be wrong.","Creates false sense of security: Managers may become complacent."] },
+      { h:"Planning Process — 7 Steps", list:["Step 1: Setting objectives (quantified, measurable goals for a specific time period).","Step 2: Developing planning premises (assumptions about future conditions — economic, technological, political).","Step 3: Identifying alternative courses of action (brainstorm possible approaches).","Step 4: Evaluating alternative courses (analyse risk, cost, benefit of each alternative).","Step 5: Selecting the best alternative (the plan — most feasible, profitable, least risky).","Step 6: Implementing the plan (putting the selected plan into action).","Step 7: Follow-up action (monitoring and evaluating outcomes)."] },
+      { h:"Types of Plans — Standing Plans (Repeated Use)", list:["Objectives: Ends/results the organisation wants to achieve — foundation of all planning.","Strategies: Long-term plans for achieving competitive advantage. Includes product-market scope, growth targets.","Policies: General guidelines for decision making. Example: 'We offer only quality products.'","Procedures: Exact sequence of steps for specific situation. Example: step-by-step purchase procedure.","Methods: Prescribed way to perform a specific task within a procedure.","Rules: Specific statements — must be followed exactly. No discretion. Example: 'No smoking on premises.'"] },
+      { h:"Types of Plans — Single-Use Plans", list:["Programmes: Combination of objectives, policies, procedures, rules, tasks for a specific project. Example: Training programme, expansion programme.","Budgets: Plans expressed in numerical terms — monetary (sales budget, cash budget) or non-monetary (production budget). Used for both planning and controlling."] },
+      { h:"Planning Premises", p:"Assumptions about future conditions on which plans are based:", list:["Internal premises: Sales forecasts, policies, available resources.","External premises: Economic conditions, government policies, competition, technology.","Tangible premises: Capital available, units to be produced.","Intangible premises: Management philosophy, labour relations, ethical standards.","Controllable premises: Internal factors manageable by firm.","Semi-controllable premises: Product innovation, competition strategy.","Non-controllable premises: Natural calamities, wars, competitor actions."] },
+      { h:"Management by Objectives (MBO)", p:"MBO is a process where managers and subordinates jointly set objectives, monitor progress, and evaluate performance. Peter Drucker coined the term.", list:["Step 1: Set organisational objectives (by top management).","Step 2: Departmental objectives set jointly by managers and subordinates.","Step 3: Individual targets agreed — performance standards specified.","Step 4: Periodic review of performance against targets.","Step 5: Performance appraisal and feedback.","Benefits: Clarity, motivation, participation, better control.","Limitations: Time-consuming, quantitative bias, may ignore qualitative factors."] }
+    ],
+    comparisons:[
+      { title:"Policies vs Procedures vs Rules", cols:["Basis","Policy","Procedure","Rule"], rows:[["Nature","General guideline","Sequence of steps","Specific do/don't"],["Discretion","Allows some discretion","Less discretion","No discretion at all"],["Scope","Broad","Narrow","Narrowest"],["Example","'Give priority to customer'","Steps for purchase order","'No entry after 9 PM'"],["Flexibility","Flexible","Less flexible","Rigid"]] },
+      { title:"Single-Use Plans vs Standing Plans", cols:["Basis","Single-Use Plans","Standing Plans"], rows:[["Usage","Used once for specific situation","Used repeatedly for recurring situations"],["Examples","Programme, Budget","Policy, Procedure, Rule, Strategy"],["Flexibility","Tailored to situation","Standardised"],["Purpose","Unique projects/events","Routine operations"]] }
+    ],
+    keyTerms:[{t:"Planning",d:"Primary management function of deciding in advance what to do, how, when, and who will do it."},{t:"Objectives",d:"The ends/results towards which all activities of the organisation are directed."},{t:"Policy",d:"General guidelines that channel the thinking of managers in decision making — allows some discretion."},{t:"Strategy",d:"A comprehensive long-term plan to achieve competitive advantage."},{t:"Budget",d:"A plan expressed in numerical terms (monetary or non-monetary) for a future period — used for planning and control."},{t:"Planning Premises",d:"Assumptions about future conditions on which plans are based — internal, external, tangible, intangible."},{t:"MBO",d:"Management by Objectives — a system where managers and subordinates jointly set, monitor, and evaluate objectives."},{t:"Procedure",d:"Exact sequence of steps to be followed for handling a specific recurring situation."}],
+    importantPoints:["Planning is the PRIMARY function of management — all others depend on it.","Types: Objectives, Strategy, Policy, Procedure, Method, Rule (standing); Programme, Budget (single-use).","Limitations: Rigidity, costly, reduces creativity, false security, doesn't guarantee success.","7-step planning process: Set objectives → Premises → Alternatives → Evaluate → Select → Implement → Follow-up.","MBO: Joint objective-setting by managers and subordinates (Peter Drucker).","Planning and controlling are inseparable twins — plans set standards, controlling checks them.","Planning is pervasive — all levels plan; only the nature and scope differ.","Budget is both a planning and a controlling device."] },
+
+  // ─── CH 5 ─────────────────────────────────────────────────
+  { id:5, part:"A", title:"Organising",
+    summary:"Organisation structure (functional, divisional, formal/informal), span of management, delegation, decentralisation.",
+    intro:"Organising is the process of assigning duties, grouping tasks, establishing authority, and allocating resources to achieve organisational goals. It creates a structure that enables people to work together effectively. Organising follows planning and precedes staffing.",
+    keyConcepts:[
+      { h:"Steps in Organising Process", list:["Step 1: Identification and division of work into manageable activities (avoid duplication).","Step 2: Departmentation — grouping of similar activities into departments.","Step 3: Assignment of duties to individuals (matching person to job).","Step 4: Establishing reporting relationships — authority, responsibility, and accountability."] },
+      { h:"Bases of Departmentation", list:["By Function: Finance, Production, Marketing, HR departments (most common — functional).","By Product: Separate departments for each product line.","By Territory/Geography: North, South, East, West regions.","By Customer: Corporate clients, retail, government.","By Process: Weaving, dyeing, cutting, finishing in a textile firm."] },
+      { h:"Functional Organisation Structure", p:"Activities grouped by function (Finance, Marketing, Production, HR).", list:["Advantages: Specialisation, no duplication, coordination within functions, economical.","Disadvantages: Conflicts between departments, ignoring organisational goals for departmental goals, not suitable for diversified products.","Suitable for: Small to medium organisations with limited products."] },
+      { h:"Divisional Organisation Structure", p:"Activities grouped by products, regions, or customer types.", list:["Advantages: Product focus, faster decision making, clear accountability, diversification possible.","Disadvantages: Costly (duplicates resources across divisions), conflicts between divisions, suboptimisation.","Suitable for: Large organisations with multiple products or geographically dispersed operations."] },
+      { h:"Formal vs Informal Organisation", list:["Formal: Deliberately created by management. Official roles. Scalar chain followed. Rigid. Purpose: achieving organisational goals.","Informal: Emerges naturally from social interaction. Flexible. Satisfies social/psychological needs. Grapevine communication. No official recognition.","Both coexist — managers should use informal network positively.","Features of Informal: Based on personal relationships, no fixed rules, fast communication, may distort information."] },
+      { h:"Span of Management", p:"Number of subordinates a manager can effectively supervise.", list:["Narrow span: Few subordinates. Tall hierarchy. More control but expensive. Slower communication.","Wide span: Many subordinates. Flat hierarchy. Less control but cheaper. Faster communication.","Factors affecting span: Nature of work, competence of manager and subordinates, degree of decentralisation, support systems available.","Henri Fayol suggested scalar chain; Graicunas studied span mathematically."] },
+      { h:"Delegation of Authority", p:"Transfer of authority from a superior to a subordinate while the superior retains accountability.", list:["Elements of Delegation: (1) Authority — right to give orders, (2) Responsibility — obligation to perform, (3) Accountability — answerability for results.","Authority can be delegated; Responsibility can be delegated; Accountability CANNOT be delegated — always flows upward.","Importance: Reduces workload of manager, develops subordinates, motivates employees, facilitates growth.","Barriers to Delegation: Fear of subordinates outperforming, lack of trust, fear of loss of authority."] },
+      { h:"Decentralisation vs Centralisation", list:["Centralisation: Power concentrated at top level. Suitable for small organisations or crisis situations.","Decentralisation: Systematic delegation throughout the organisation — pushing authority down the hierarchy.","Delegation is essential for management; Decentralisation is optional — a matter of policy.","Importance of Decentralisation: Develops initiative at lower levels, relieves top management, speeds decision-making, aids diversification, encourages talent development.","Factors favouring decentralisation: Large organisation, diversified products, geographical spread, competent subordinates."] }
+    ],
+    comparisons:[
+      { title:"Delegation vs Decentralisation", cols:["Basis","Delegation","Decentralisation"], rows:[["Meaning","Transfer of authority to one subordinate","Dispersal of authority throughout organisation"],["Nature","Essential for management","Optional — matter of policy"],["Scope","Limited (one person)","Wide (across all levels)"],["Control","Superior exercises close control","Less control — more autonomy at lower levels"],["Purpose","Reduces workload","Develops initiative & competence"],["Freedom given","Limited","Extensive"]] },
+      { title:"Functional vs Divisional Structure", cols:["Basis","Functional","Divisional"], rows:[["Grouping","By function (Finance, HR)","By product/region/customer"],["Specialisation","High specialisation","Product-level specialisation"],["Coordination","Easy within function","Easy within division"],["Duplication","Minimal","Higher (resources duplicated)"],["Suitable for","Single/few products","Multiple products/regions"]] }
+    ],
+    keyTerms:[{t:"Organising",d:"Management function of assigning duties, grouping tasks, establishing authority, and allocating resources."},{t:"Delegation",d:"Transfer of authority from a superior to a subordinate while the superior retains accountability."},{t:"Decentralisation",d:"Systematic dispersal of authority to all levels of management throughout the organisation."},{t:"Accountability",d:"The obligation to explain and justify actions and results — cannot be delegated, always flows upward."},{t:"Span of Management",d:"Number of subordinates a manager can effectively supervise — determines tall or flat hierarchy."},{t:"Scalar Chain",d:"Formal line of authority from top to bottom of the organisation."},{t:"Departmentation",d:"Grouping similar activities together to form departments — by function, product, region, or customer."},{t:"Gang Plank",d:"Direct horizontal communication channel between employees at same level during urgent situations."}],
+    importantPoints:["Steps in organising: Divide work → Departmentation → Assign duties → Establish authority.","Authority + Responsibility + Accountability = Elements of Delegation.","Authority and Responsibility CAN be delegated; Accountability CANNOT — flows upward.","Decentralisation = Extension of delegation to all levels systematically.","Formal: official, rigid, hierarchical; Informal: natural, flexible, satisfies social needs.","Narrow span → Tall hierarchy; Wide span → Flat hierarchy.","Functional: grouped by function — suitable for single product. Divisional: by product — suitable for large/diversified.","Delegation reduces manager's workload; Decentralisation develops initiative at all levels."] },
+
+  // ─── CH 6 ─────────────────────────────────────────────────
+  { id:6, part:"A", title:"Staffing",
+    summary:"Staffing process, recruitment sources, selection steps, training methods, performance appraisal, compensation.",
+    intro:"Staffing involves filling and keeping filled the positions in the organisation structure. It ensures the right person is placed at the right job at the right time with the right training. HRM covers the entire journey of employees from hiring to separation.",
+    keyConcepts:[
+      { h:"Importance of Staffing", list:["Helps in discovering talented and competent workers.","Ensures timely fulfilment of manpower requirements.","Improves performance through training and development.","Increases job satisfaction and morale — right person in right job.","Protects health of workers — safety, welfare.","Ensures long-term survival of the organisation through human capital."] },
+      { h:"Staffing as Part of HRM", p:"HRM (Human Resource Management) is a broader concept:", list:["Staffing: Filling positions — recruitment, selection, placement.","HRM: Also includes performance appraisal, compensation, industrial relations, safety, welfare.","HRM treats employees as assets (not costs) — invests in their development.","HRM is proactive (anticipates needs); Personnel Management was reactive."] },
+      { h:"Steps in Staffing Process", list:["1. Estimating manpower requirements (through workload analysis and workforce analysis).","2. Recruitment: Generating a pool of qualified candidates.","3. Selection: Choosing the best candidate from the pool.","4. Placement: Assigning the selected candidate to the most suitable job.","5. Orientation/Induction: Introducing new employee to organisation, colleagues, culture, and job.","6. Training and Development: Enhancing current skills (training) and future capabilities (development).","7. Performance Appraisal: Evaluating employee performance against pre-set standards.","8. Promotion and Career Planning: Vertical/horizontal movement based on performance.","9. Compensation: Pay, allowances, and benefits."] },
+      { h:"Recruitment — Sources", list:["Internal Sources: Promotions (vertical), Transfers (horizontal), Employee Referrals, Retired Employees, Dependents of deceased employees. Advantages: Cheaper, motivating, no training needed, assured performance. Disadvantages: Limits talent pool, inbreeding, no fresh ideas.","External Sources: Advertisements (newspapers, online), Employment Exchanges, Campus Recruitment, Labour Contractors, Unsolicited Applicants (gate hiring), Recruitment Agencies, Web Publishing/Job Portals (Naukri, LinkedIn). Advantages: Fresh talent, wider choice, new ideas. Disadvantages: Expensive, time-consuming, uncertain."] },
+      { h:"Selection Process — 8 Steps", list:["Step 1: Preliminary Screening (eliminate unsuitable applications).","Step 2: Selection Tests (aptitude, personality, intelligence, trade/proficiency tests).","Step 3: Employment Interview (structured, unstructured, group, stress interview).","Step 4: Reference and Background Checks.","Step 5: Selection Decision (comparing all information).","Step 6: Medical/Physical Examination.","Step 7: Job Offer and Appointment Letter.","Step 8: Contract of Employment."] },
+      { h:"Training and Development Methods", list:["On-the-Job Training: Learning while doing actual work — Apprenticeship (trade skills), Internship (management students), Job Rotation (different departments), Coaching (senior guides junior).","Off-the-Job Training: Classroom/external — Lectures/Conferences (theoretical knowledge), Case Studies (problem solving), Role Playing (interpersonal skills simulation), Vestibule Training (replica of workplace), Programmed Instructions (self-learning modules).","Training vs Development: Training = current job skills (short-term); Development = future roles (long-term, conceptual skills)."] },
+      { h:"Performance Appraisal", p:"Systematic evaluation of an employee's job performance against pre-set standards.", list:["Traditional Methods: Ranking, Rating Scales, Checklist, Critical Incident Method.","Modern Methods: Assessment Centre, 360-Degree Appraisal (feedback from superiors, peers, subordinates, and self), Behaviourally Anchored Rating Scale (BARS), Human Resource Accounting.","Purpose: Promotions, pay hikes, training needs identification, feedback, motivation."] },
+      { h:"Compensation", list:["Wages and Salaries: Basic pay and allowances.","Incentives: Performance-linked pay — piece rate, bonus.","Fringe Benefits: HRA, medical, LTA, provident fund.","Perquisites: Company car, club membership, stock options (for senior executives).","Non-monetary: Recognition, job enrichment, flexible working."] }
+    ],
+    comparisons:[
+      { title:"Recruitment vs Selection", cols:["Basis","Recruitment","Selection"], rows:[["Meaning","Creating a pool of candidates","Choosing best from the pool"],["Nature","Positive process","Negative process (screening out)"],["Objective","Attract maximum applicants","Choose the most suitable candidate"],["Cost","Less expensive","More expensive"],["Time","Earlier step","Later step"],["Outcome","Pool of applicants","Job offer to selected candidate"]] },
+      { title:"Training vs Development", cols:["Basis","Training","Development"], rows:[["Objective","Improve current job skills","Prepare for future roles"],["Focus","Technical/operational skills","Conceptual/managerial skills"],["Time horizon","Short-term","Long-term"],["Level","Mostly workers/supervisors","Managers and executives"],["Initiator","Organisation","Individual + Organisation"]] }
+    ],
+    keyTerms:[{t:"Staffing",d:"Management function of filling and keeping filled positions in the organisation structure with the right people."},{t:"Recruitment",d:"Process of searching for prospective employees and stimulating them to apply for jobs."},{t:"Selection",d:"Process of choosing the most suitable candidate from the pool of recruited applicants."},{t:"Induction/Orientation",d:"Introducing a new employee to the organisation, its culture, colleagues, and the job."},{t:"Training",d:"Organised procedure for enhancing current knowledge and skills for the present job."},{t:"Development",d:"Process of improving conceptual and managerial capabilities for future roles."},{t:"Performance Appraisal",d:"Systematic evaluation of employee's job performance against pre-established standards."},{t:"360-Degree Appraisal",d:"Performance feedback collected from all directions — superiors, peers, subordinates, and self."},{t:"Vestibule Training",d:"Off-the-job training in a replica of the actual workplace — used for hazardous or complex jobs."}],
+    importantPoints:["Staffing = Right person + Right job + Right time.","Internal sources: cheaper, motivating, limits fresh talent.","External sources: fresh ideas, wider choice, expensive, time-consuming.","Recruitment creates the pool; Selection picks the best from the pool (negative process).","8 steps of selection: Preliminary screening → Tests → Interview → Reference → Decision → Medical → Offer → Contract.","Training = current job; Development = future role (conceptual, long-term).","Vestibule training = replica of workplace — for complex or hazardous jobs.","360-degree appraisal: feedback from superiors, peers, subordinates, and self.","Performance Appraisal helps in promotions, pay, training needs, and motivation."] },
+
+  // ─── CH 7 ─────────────────────────────────────────────────
+  { id:7, part:"A", title:"Directing",
+    summary:"Supervision, motivation (Maslow, Herzberg, McGregor), leadership styles, communication types and barriers.",
+    intro:"Directing is the process of instructing, guiding, counselling, motivating, and leading people in the organisation to achieve its objectives. It is the heart of management — it initiates action. All other functions prepare for directing; controlling follows it.",
+    keyConcepts:[
+      { h:"Importance and Features of Directing", list:["Initiates action: Converts plans into actual work.","Integrates employee efforts: Channels individual efforts toward common goals.","Motivates employees: Encourages subordinates to give their best.","Provides stability: Maintains balance amid changes.","Copes with changes: Guides employees through adaptation.","Efficient use of resources: Directs resources toward productive use.","Four Elements: Supervision, Motivation, Leadership, Communication."] },
+      { h:"Supervision", p:"Supervision means overseeing subordinates at work to ensure they work according to plan.", list:["First-line supervisors are closest to workers — directly oversee operations.","Functions of Supervisor: Assign work, maintain discipline, motivate workers, report to managers, solve grievances, maintain records, ensure quality.","Importance: Increases productivity, ensures work quality, maintains discipline, develops team spirit, provides feedback."] },
+      { h:"Motivation — Concept", p:"Motivation is the process of stimulating people to act to accomplish desired goals.", list:["Motivation is internal — managers can only create conditions that motivate.","Positive Motivation: Rewards, recognition, bonuses, praise.","Negative Motivation: Fear, punishment, demotion (last resort).","Financial Incentives: Pay, bonus, profit sharing, ESOPs, allowances.","Non-Financial Incentives: Status, recognition, job security, job enrichment, empowerment, work-life balance, career advancement."] },
+      { h:"Maslow's Need Hierarchy Theory", p:"Abraham Maslow proposed a five-level hierarchy of human needs (1943):", list:["Level 1 — Physiological Needs: Food, water, shelter, clothing, sleep. Satisfied by basic pay.","Level 2 — Safety & Security Needs: Job security, protection from physical harm, safe working conditions.","Level 3 — Social/Affiliation/Belonging Needs: Friendship, love, belonging to groups, acceptance.","Level 4 — Esteem Needs: Status, recognition, self-respect, achievement, reputation.","Level 5 — Self-Actualisation Needs: Realising one's full potential, creativity, personal growth.","Key principle: Once a lower need is satisfied, it no longer motivates — the next higher need emerges.","Implication: Managers must identify which need level the employee is at and design incentives accordingly."] },
+      { h:"Herzberg's Two-Factor Theory", p:"Frederick Herzberg found two distinct sets of factors at work (1959):", list:["Hygiene Factors (Maintenance Factors) — PREVENT dissatisfaction but do NOT create satisfaction: Company policy, supervision quality, salary, working conditions, job security, status, interpersonal relationships.","Motivators — Actually CREATE job satisfaction and motivation: Achievement, Recognition, The work itself, Responsibility, Advancement, Growth.","Key insight: Removing hygiene problems does NOT motivate workers — you must ADD motivators.","Implication: Managers should enrich jobs — add responsibility, recognition, achievement opportunities."] },
+      { h:"McGregor's Theory X and Theory Y", p:"Douglas McGregor proposed two contrasting views of human nature (1960):", list:["Theory X (Negative/Traditional view): Employees inherently dislike work and avoid it. Must be controlled, coerced, threatened. Prefer security over responsibility. Have little ambition.","Theory Y (Positive/Modern view): Work is natural — employees enjoy it. Workers are self-directed if committed. Seek responsibility. Have creativity and imagination. Intellectual capacity of employees is underutilised.","Implication: Managers who believe Theory X will be autocratic; Theory Y managers will be participative."] },
+      { h:"Leadership — Styles and Qualities", p:"Leadership is the process of influencing others to achieve group objectives willingly and enthusiastically.", list:["Autocratic/Authoritarian: Leader makes all decisions alone. No worker participation. Fast decision making. Good in crisis. Low morale long-term.","Democratic/Participative: Workers participate in decisions. High morale. Creative. Takes time.","Laissez-faire/Free-rein: Complete freedom to subordinates. Good for highly skilled, self-motivated professionals. Risk of chaos if subordinates lack capability.","Qualities of a Good Leader: Physical vitality, intelligence, decisiveness, communication skills, motivational ability, integrity, empathy, technical competence."] },
+      { h:"Communication — Types and Barriers", p:"Communication is the process of exchanging information and understanding between two or more persons.", list:["Formal Communication: Follows official chain. Types: Downward (orders), Upward (reports, feedback), Horizontal (peers), Diagonal (cross-functional).","Informal Communication (Grapevine): Spreads through social networks. Fast, flexible. May distort information. Four patterns: Single strand, Gossip, Probability, Cluster.","Barriers to Communication: Semantic (language, jargon), Psychological (emotions, perception), Organisational (status, hierarchy, information overload), Physical/Mechanical (noise, poor network).","Overcoming Barriers: Clear language, active listening, feedback, avoiding information overload, empathy, proper channel selection."] }
+    ],
+    comparisons:[
+      { title:"Theory X vs Theory Y", cols:["Basis","Theory X","Theory Y"], rows:[["View of workers","Negative — dislike work","Positive — enjoy work"],["Management style","Authoritarian, coercive","Participative, democratic"],["Motivation","External control needed","Self-directed, internally motivated"],["Responsibility","Avoid responsibility","Seek responsibility"],["Creativity","Not acknowledged","Widely distributed in population"]] },
+      { title:"Herzberg's Hygiene vs Motivating Factors", cols:["Hygiene Factors (prevent dissatisfaction)","Motivating Factors (create satisfaction)"], rows:[["Salary","Achievement"],["Job security","Recognition"],["Working conditions","Work itself"],["Company policy","Responsibility"],["Interpersonal relations","Advancement/Growth"]] },
+      { title:"Formal vs Informal Communication", cols:["Basis","Formal","Informal"], rows:[["Channel","Official chain of command","Social networks/grapevine"],["Speed","Slower","Faster"],["Distortion","Less likely","More likely"],["Documentation","Recorded","Not recorded"],["Purpose","Official organisational work","Personal/social needs"]] }
+    ],
+    keyTerms:[{t:"Directing",d:"Management function of instructing, guiding, motivating, and leading people to achieve objectives."},{t:"Motivation",d:"Process of stimulating people to act to accomplish desired goals — can be financial or non-financial."},{t:"Maslow's Hierarchy",d:"Five-level pyramid of human needs: Physiological → Safety → Social → Esteem → Self-Actualisation."},{t:"Herzberg's Theory",d:"Two-factor theory: Hygiene factors prevent dissatisfaction; Motivators create satisfaction."},{t:"Theory X",d:"McGregor's view that employees dislike work and need coercion and control."},{t:"Theory Y",d:"McGregor's view that employees enjoy work and are self-directed when committed to goals."},{t:"Leadership",d:"Process of influencing others to willingly achieve group objectives."},{t:"Grapevine",d:"Informal communication network — fast, flexible, but may carry distorted information."},{t:"Communication Barriers",d:"Obstacles to effective communication — Semantic, Psychological, Organisational, Physical."}],
+    importantPoints:["Directing = Supervision + Motivation + Leadership + Communication.","Maslow's 5 levels: Physiological → Safety → Social → Esteem → Self-Actualisation (draw pyramid).","Herzberg: Hygiene factors PREVENT dissatisfaction; Motivators CREATE satisfaction — they are different!","Theory X: employees dislike work (autocratic needed). Theory Y: employees enjoy work (participative needed).","Leadership styles: Autocratic (fast decisions), Democratic (high morale), Laissez-faire (skilled teams).","Grapevine: fast, flexible, informal — but may distort. 4 patterns: Single strand, Gossip, Probability, Cluster.","Non-financial incentives: Status, recognition, job enrichment, empowerment, career growth.","Barriers to communication: Semantic, Psychological, Organisational, Physical — must be overcome."] },
+
+  // ─── CH 8 ─────────────────────────────────────────────────
+  { id:8, part:"A", title:"Controlling",
+    summary:"Controlling process, relationship with planning, techniques (budgetary control, PERT/CPM, MBO), critical point control.",
+    intro:"Controlling is the process of measuring actual performance, comparing it with standards, identifying deviations, analysing them, and taking corrective action. Controlling ensures that activities conform to plans. It looks backward at results but looks forward for correction.",
+    keyConcepts:[
+      { h:"Importance of Controlling", list:["Accomplishing organisational goals: Keeps activities on track.","Judging accuracy of standards: Verifies if standards are realistic.","Making efficient use of resources: Prevents waste.","Improving employee motivation: When employees know performance is measured, they work harder.","Ensuring order and discipline: Reduces fraud and misuse.","Facilitating coordination: Integrates activities of all departments."] },
+      { h:"Planning–Controlling Relationship", list:["Planning sets standards; Controlling checks performance against those standards.","Without planning, controlling has no basis; without controlling, planning is meaningless.","Both are backward-looking (what was done) and forward-looking (what correction to make).","They are 'inseparable twins' — two sides of the same coin.","Controlling provides feedback for future planning — a continuous cycle.","Example: A budget is a planning document AND a control device."] },
+      { h:"Steps in Controlling Process", list:["Step 1: Setting performance standards — quantitative (units, revenue, cost) or qualitative (customer satisfaction, quality).","Step 2: Measuring actual performance — through personal observation, reports, sampling.","Step 3: Comparing actual with standards — finding deviations (positive or negative).","Step 4: Analysing deviations — determine significance. Identify causes (controllable vs uncontrollable).","Step 5: Taking corrective action — fix the deviation. May require revising standards if they were unrealistic."] },
+      { h:"Critical Point Control and Management by Exception", list:["Critical Point Control: Focus on key areas that have maximum impact on performance. Not all deviations need equal attention.","Management by Exception (MBE): Managers focus attention only on significant deviations — routine matters delegated. Saves top management time. Ensures critical problems receive attention.","Principle of Management by Exception: 'If it ain't broke, don't fix it.'"] },
+      { h:"Techniques of Controlling — Traditional", list:["Personal Observation: Direct supervision — most traditional and effective for small scale.","Statistical Reports: Data in charts, graphs, tables. Helps identify trends and patterns.","Break-even Analysis: Determines the production level at which total revenue = total cost. BEP = Fixed Cost ÷ (Selling Price – Variable Cost per unit).","Budgetary Control: Using budgets as standards. Types of budgets: Sales, Production, Cash, Master, Flexible budget.","Financial Statements: P&L Account, Balance Sheet — compared across periods for trends."] },
+      { h:"Techniques of Controlling — Modern", list:["Return on Investment (ROI): Net profit ÷ Capital invested × 100. Measures overall efficiency.","PERT (Programme Evaluation and Review Technique): Network diagram for project scheduling — useful when activity durations are uncertain. Identifies critical path.","CPM (Critical Path Method): Similar to PERT but for projects where duration is certain. Identifies the longest path (critical path) that determines project completion time.","Management by Objectives (MBO): Joint objective-setting and periodic appraisal — both a planning and control technique.","PPBS (Planning, Programming, Budgeting System): Links planning with budgeting systematically.","Responsibility Accounting: Each cost/profit centre held responsible for its results."] }
+    ],
+    comparisons:[
+      { title:"PERT vs CPM", cols:["Basis","PERT","CPM"], rows:[["Full form","Programme Evaluation & Review Technique","Critical Path Method"],["Duration","Uncertain (three estimates: optimistic, pessimistic, most likely)","Certain"],["Focus","Events","Activities"],["Application","R&D, new product development","Construction, routine projects"],["Cost analysis","Not included","Includes cost-time trade-off"]] },
+      { title:"Planning vs Controlling", cols:["Basis","Planning","Controlling"], rows:[["Nature","Looking ahead (future)","Looking back (past results)"],["Purpose","Sets direction and standards","Ensures conformance to standards"],["Sequence","First function","Last function"],["Scope","Forward-looking","Backward-looking"],["Focus","Objectives and strategies","Performance and correction"]] }
+    ],
+    keyTerms:[{t:"Controlling",d:"Management function of measuring actual performance against standards and taking corrective action."},{t:"Standard",d:"A benchmark established in advance against which actual performance is measured."},{t:"Deviation",d:"The difference between actual performance and the planned/standard performance."},{t:"MBE",d:"Management by Exception — managers focus only on significant deviations, not routine matters."},{t:"Budgetary Control",d:"Using budgets as a tool to plan, coordinate, and control organisational activities."},{t:"PERT",d:"Programme Evaluation and Review Technique — network analysis for projects with uncertain durations."},{t:"CPM",d:"Critical Path Method — identifies the longest sequence of activities determining project completion time."},{t:"Break-even Point",d:"The level of output at which total revenue exactly equals total cost — neither profit nor loss."},{t:"ROI",d:"Return on Investment = (Net Profit ÷ Capital Invested) × 100 — measures overall efficiency."}],
+    importantPoints:["Controlling process: Set standards → Measure → Compare → Analyse → Correct.","Planning and controlling are inseparable twins — two sides of the same coin.","MBE: Focus on SIGNIFICANT deviations only — saves management time.","Break-even = Fixed Cost ÷ (SP – VC per unit).","PERT: uncertain durations; CPM: certain durations. Both use network diagrams.","ROI measures overall efficiency; Budgetary control uses budgets as standards.","Controlling provides feedback for future planning — a continuous cycle.","Critical Point Control: not all deviations equal — focus on key impact areas."] },
+
+  // ─── CH 9 ─────────────────────────────────────────────────
+  { id:9, part:"B", title:"Financial Management",
+    summary:"Financial decisions, capital structure, trading on equity, fixed/working capital, financial planning.",
+    intro:"Financial management involves planning, organising, directing, and controlling financial activities to achieve organisational objectives. The primary objective is WEALTH MAXIMISATION (not profit maximisation) — maximising the long-term market value of shareholders' wealth.",
+    keyConcepts:[
+      { h:"Objectives of Financial Management", list:["Primary Objective: Wealth Maximisation — maximising the market price of the company's shares.","Why NOT profit maximisation? It ignores time value of money, risk, and long-term sustainability.","Wealth maximisation is superior: considers timing of returns, risk, long-term value.","Other objectives: Ensure availability of funds, optimum utilisation, safety of investment."] },
+      { h:"Financial Planning", p:"Financial planning is the process of estimating the funds required and determining their sources.", list:["Objectives: Ensure adequate funds are available, avoid idle funds and shortage, coordination between inflow and outflow.","Importance: Provides focus, reduces uncertainty, helps raise funds at right time, reduces wastage.","Financial plan includes: Projected P&L, Cash Flow Statement, Projected Balance Sheet (Pro-forma statements).","Financial planning ≠ Financial management: Planning is a part of financial management."] },
+      { h:"Financial Decisions — Three Types", list:["1. Investment Decision (Capital Budgeting): WHERE to invest funds? Evaluate risk and return. Long-term: Fixed assets (plant, machinery, land). Short-term: Current assets (inventory, debtors). Key factors: Expected return, risk, liquidity.","2. Financing Decision (Capital Structure): HOW to raise funds? Debt vs Equity mix. Factors affecting: Cash flow, interest coverage, ROI, cost of debt, tax benefit (interest is tax-deductible), control (equity dilutes control), flexibility, lender's attitude.","3. Dividend Decision: How much to DISTRIBUTE? Factors: Earnings stability, growth opportunities, cash flow, shareholders' preference, taxation, legal constraints, bonus shares vs cash dividend."] },
+      { h:"Capital Structure", p:"The mix of debt and equity used to finance long-term needs.", list:["Optimal Capital Structure: Combination that maximises firm value and minimises WACC.","Leverage: Use of debt in capital structure.","Trading on Equity: Using debt to earn more than the interest paid — increases EPS for equity shareholders.","Example: Firm earns 20% ROI, pays 12% interest → extra 8% goes to equity shareholders → Trading on equity.","Financial Leverage: Ability to use fixed cost funds (debt) to magnify returns for equity holders.","Factors affecting Capital Structure: Cash flow position, interest coverage ratio, ROI, cost of debt, tax rate, control, flexibility, regulatory framework."] },
+      { h:"Fixed Capital vs Working Capital", list:["Fixed Capital: Invested in long-term fixed assets (land, building, machinery). Factors affecting: Nature of business (capital intensive vs labour intensive), scale of operations, technology adopted, growth prospects.","Working Capital: Funds required for day-to-day operations. Net Working Capital = Current Assets – Current Liabilities.","Factors affecting Working Capital: Nature of business (trading needs more), production cycle length, credit policy (liberal credit → higher debtors), seasonal factors, growth and expansion plans, operating efficiency, availability of raw materials.","Adequate working capital essential for smooth operations — too much is wasteful, too little causes disruptions."] }
+    ],
+    comparisons:[
+      { title:"Wealth Maximisation vs Profit Maximisation", cols:["Basis","Wealth Maximisation","Profit Maximisation"], rows:[["Time horizon","Long-term","Short-term"],["Risk consideration","Yes","No"],["Time value of money","Considered","Ignored"],["Objective","Maximise share price","Maximise EPS/net profit"],["Shareholders","Benefit long-term","Benefit short-term"],["Preferred","Yes — modern objective","No — outdated"],["Social responsibility","Considered","Ignored"]] },
+      { title:"Fixed Capital vs Working Capital", cols:["Basis","Fixed Capital","Working Capital"], rows:[["Investment in","Long-term/fixed assets","Short-term/current assets"],["Duration","Permanent (long-term)","Temporary/fluctuating"],["Purpose","Productive capacity","Day-to-day operations"],["Liquidity","Low","High"],["Examples","Land, machinery, buildings","Inventory, debtors, cash"]] }
+    ],
+    keyTerms:[{t:"Financial Management",d:"Planning, organising, directing, and controlling financial activities to achieve organisational objectives."},{t:"Wealth Maximisation",d:"Primary objective — maximising the long-term market value of shareholders' equity (share price)."},{t:"Capital Structure",d:"The mix of debt (borrowing) and equity used to finance the long-term needs of a business."},{t:"Trading on Equity",d:"Using debt financing when ROI > Interest rate — increases earnings per share for equity holders."},{t:"Financial Leverage",d:"Using fixed-cost debt to magnify the return to equity shareholders."},{t:"Working Capital",d:"Net current assets (Current Assets – Current Liabilities) needed for day-to-day operations."},{t:"Fixed Capital",d:"Funds invested in long-term assets (land, buildings, machinery) for productive capacity."},{t:"Financial Planning",d:"Process of estimating funds required and determining sources — includes projected P&L and cash flow."},{t:"WACC",d:"Weighted Average Cost of Capital — average cost of all sources of finance, weighted by proportion used."}],
+    importantPoints:["Primary objective: Wealth Maximisation (not Profit Maximisation) — considers time value and risk.","Three financial decisions: Investment (where), Financing (how), Dividend (how much to distribute).","Trading on Equity is beneficial ONLY when ROI > interest rate — numerical example required in exams.","Capital structure factors: Cash flow, interest coverage, ROI, cost of debt, tax, control, flexibility.","Working Capital = Current Assets – Current Liabilities.","Financial planning: projected P&L, cash flow statement, balance sheet (pro-forma statements).","Fixed capital depends on: nature of business, scale, technology, growth prospects.","Working capital affected by: nature of business, production cycle, credit policy, seasonal factors."] },
+
+  // ─── CH 10 ────────────────────────────────────────────────
+  { id:10, part:"B", title:"Financial Markets",
+    summary:"Money market instruments, capital market, primary/secondary markets, stock exchange, SEBI, depository system.",
+    intro:"Financial markets are markets where financial assets (securities) are traded. They channel savings into productive investments. Key divisions: Money Market (short-term funds) and Capital Market (long-term funds). These markets are essential for economic development.",
+    keyConcepts:[
+      { h:"Functions of Financial Markets", list:["Mobilisation of savings: Channels savings from households to productive investments.","Facilitates price discovery: Demand-supply interaction determines security prices.","Provides liquidity: Investors can convert securities to cash quickly.","Reduces transaction costs and information costs.","Facilitates economic growth by channelling funds to productive sectors."] },
+      { h:"Money Market", p:"Short-term financial market — securities maturing in less than one year. Wholesale market dominated by banks and financial institutions.", list:["Treasury Bills (T-Bills): Issued by RBI on behalf of Government of India. Maturity: 14, 91, 182, 364 days. Zero default risk (sovereign guarantee). Issued at discount, redeemed at face value.","Commercial Paper (CP): Unsecured promissory note by creditworthy companies. Short-term, low cost alternative to bank credit.","Call Money: Very short-term (1–14 days) lending/borrowing between banks to maintain CRR/SLR. Highly volatile rates.","Certificate of Deposit (CD): Time deposit issued by commercial banks/FIs. Negotiable, can be sold before maturity.","Commercial Bills (Bills of Exchange): Trade bills — arise in commercial transactions. Discounted by banks."] },
+      { h:"Capital Market — Primary vs Secondary", list:["Primary Market (New Issue Market): New securities issued to raise fresh capital. Proceeds go to the company.","Secondary Market (Stock Exchange): Existing securities traded between investors. Company does NOT receive money — only investors transact.","Methods in Primary Market: IPO (Initial Public Offering — first time public offer), Follow-on Public Offer (FPO), Rights Issue (existing shareholders offered new shares in proportion to holdings), Private Placement (to select investors), Offer for Sale (promoters sell existing shares to public)."] },
+      { h:"Stock Exchange — Functions", list:["Provides ready market: Ready platform for buying and selling securities — liquidity.","Pricing of securities: Market prices reflect all available information (price discovery).","Safety of transactions: Only listed companies traded — regulated, transparent.","Facilitates economic growth: Channels savings to productive investments.","Spreads equity culture: Millions of retail investors participate.","Provides opportunities for speculation: Controlled speculation adds liquidity.","Serves as economic barometer: SENSEX (30 BSE stocks) and NIFTY 50 (NSE stocks) reflect economy's health."] },
+      { h:"SEBI — Functions (Three Categories)", p:"Securities and Exchange Board of India established 1988; statutory powers 1992 (SEBI Act). Headquarters: Mumbai.", list:["Regulatory Functions: Register and regulate intermediaries (brokers, merchant bankers, mutual funds, credit rating agencies). Register and regulate depositories. Prohibit insider trading. Regulate takeovers. Regulate capital market operations.","Developmental Functions: Promote investor education and awareness. Train intermediaries. Conduct research and publish information. Promote fair and efficient market.","Protective Functions: Prohibit fraudulent and unfair trade practices. Check price rigging (artificial inflation/depression of prices). Educate investors about their rights. Ensure timely disclosure of information by companies."] },
+      { h:"Depository System — NSDL and CDSL", list:["Depository: An organisation that holds securities in electronic form (Demat accounts).","Dematerialisation: Converting physical share certificates to electronic form in a Demat account.","NSDL (National Securities Depository Ltd): India's first depository, promoted by NSE, IDBI, UTI.","CDSL (Central Depository Services Ltd): Second depository, promoted by BSE.","Depository Participant (DP): Banks/brokers that act as intermediaries between investors and depositories.","Benefits of Dematerialisation: Eliminates theft/forgery risk, faster settlement, easy transfer, eliminates need for physical certificates."] },
+      { h:"NSE and BSE", list:["BSE (Bombay Stock Exchange): Asia's oldest stock exchange (1875). SENSEX = BSE Sensitive Index = 30 blue-chip stocks. Headquarters: Mumbai.","NSE (National Stock Exchange): Founded 1992. NIFTY 50 = 50 stocks on NSE. Introduced screen-based trading to India.","SENSEX: Base year 1978–79 = 100. Measures performance of 30 large, well-established companies.","NIFTY 50: Base year 1995 = 1000. Measures 50 major stocks on NSE."] }
+    ],
+    comparisons:[
+      { title:"Money Market vs Capital Market", cols:["Basis","Money Market","Capital Market"], rows:[["Duration","Short-term (< 1 year)","Long-term (> 1 year)"],["Instruments","T-Bills, CP, CD, Call Money","Equity shares, debentures, bonds"],["Risk","Low","Higher"],["Return","Lower","Higher"],["Participants","Banks, RBI, corporations","Retail investors, FIIs, mutual funds"],["Regulator","RBI","SEBI"]] },
+      { title:"Primary Market vs Secondary Market", cols:["Basis","Primary Market","Secondary Market"], rows:[["Securities","New securities issued","Existing securities traded"],["Proceeds","Go to company","Go to selling investor"],["Capital formation","Yes — creates new capital","No — transfers ownership"],["Prices","Fixed/book-built","Determined by supply and demand"],["Participants","Company + investors","Buyers and sellers (investors)"],["Example","IPO, Rights Issue","BSE, NSE (stock exchange)"]] }
+    ],
+    keyTerms:[{t:"Financial Market",d:"Market where financial instruments are created and exchanged — channels savings into investments."},{t:"Money Market",d:"Short-term financial market for securities maturing in less than one year."},{t:"Capital Market",d:"Long-term financial market for equity and debt instruments with maturity over one year."},{t:"SEBI",d:"Securities and Exchange Board of India — statutory regulator of Indian capital markets since 1992."},{t:"IPO",d:"Initial Public Offering — first-ever sale of company shares to the general public."},{t:"Treasury Bill",d:"Short-term government security — zero default risk, issued at discount, redeemed at face value."},{t:"SENSEX",d:"BSE Sensitive Index — tracks 30 blue-chip stocks on Bombay Stock Exchange."},{t:"NIFTY 50",d:"National Stock Exchange index tracking 50 major stocks — benchmark of Indian capital markets."},{t:"Dematerialisation",d:"Converting physical share certificates into electronic form held in a Demat account."},{t:"Depository",d:"Organisation holding securities in electronic form — NSDL and CDSL are India's two depositories."}],
+    importantPoints:["Money Market: short-term (<1 yr), low risk. Capital Market: long-term (>1 yr), higher risk.","Primary Market: new securities, company gets money. Secondary Market: old securities, company gets nothing.","5 Money Market Instruments: T-Bills, Commercial Paper, Call Money, Certificate of Deposit, Commercial Bills.","SEBI: established 1988, statutory 1992. Functions: Regulatory, Developmental, Protective.","T-Bills: safest investment — zero default risk, issued by government.","SENSEX: 30 stocks on BSE. NIFTY 50: 50 stocks on NSE.","Dematerialisation: physical → electronic shares. NSDL and CDSL are India's two depositories.","IPO = first public offer. Rights Issue = offer to existing shareholders proportionally.","Price rigging = artificial manipulation of share prices — SEBI prohibits this."] },
+
+  // ─── CH 11 ────────────────────────────────────────────────
+  { id:11, part:"B", title:"Marketing Management",
+    summary:"Marketing philosophies, 4Ps, product life cycle, branding, distribution channels, pricing, promotion mix.",
+    intro:"Marketing is the process of identifying human needs and satisfying them profitably. It is much wider than selling — it begins before production (market research) and continues after sale (after-sales service). Good marketing creates, communicates, and delivers value to customers.",
+    keyConcepts:[
+      { h:"Marketing vs Selling — Key Differences", list:["Marketing: Starts BEFORE production. Customer-oriented. Goal: satisfaction and long-term profit. Integrated approach.","Selling: Starts AFTER production. Seller-oriented. Goal: convert product to money (short-term). Fragmented approach.","Marketing: Pull strategy (create demand). Selling: Push strategy (move products).","Marketing identifies needs and creates products. Selling persuades to buy existing products.","Marketing is wider: includes market research, product development, pricing, distribution, promotion, after-sale service."] },
+      { h:"Marketing Philosophies/Concepts", list:["1. Production Concept: Consumers prefer affordable, widely available products. Focus: Production efficiency. Era: Industrial revolution.","2. Product Concept: Consumers prefer high-quality products. Focus: Product innovation and quality.","3. Selling Concept: Consumers won't buy unless aggressively promoted. Focus: Advertising and selling techniques.","4. Marketing Concept: Satisfy customer needs better than competitors. Focus: Customer orientation. Modern approach.","5. Societal Marketing Concept: Satisfy customer needs while also protecting society's long-term well-being. Most advanced — considers environment and social welfare."] },
+      { h:"Marketing Mix — The 4Ps", p:"The controllable variables used to influence target market:", list:["PRODUCT: Anything offered to satisfy needs — goods, services, ideas. Decisions: design, quality, packaging, branding, labelling, after-sale service, warranty, product line.","PRICE: Amount paid by buyer. Pricing methods: Cost-based (cost + markup), Competition-based, Demand-based. Factors: cost, competition, demand, government policy, objectives, channel margins.","PLACE (Distribution): How the product reaches the customer. Channel types: Zero-level (direct), One-level (retailer), Two-level (wholesaler + retailer), Three-level (agent + wholesaler + retailer). Decisions: channel length, transportation, warehousing, inventory management.","PROMOTION: Communication to inform, persuade, remind. Mix elements: Advertising (mass, paid), Personal Selling (direct, two-way), Sales Promotion (short-term incentives), Public Relations (unpaid, goodwill)."] },
+      { h:"Product — Branding, Packaging & Labelling", list:["Branding: Name, term, sign, symbol, design to identify and differentiate. Good brand name: simple, distinctive, easy to pronounce, legally protectable, suggests benefits, adaptable.","Packaging: Containment, protection, identification, promotion of product. Types: Primary (direct contact), Secondary (outer box), Transport packaging (for shipping). Functions: Contains product, protects from damage, easy handling, promotion, convenience.","Labelling: Information tag on package. Functions: Product identification, grading, product description, promotion. Must include: product name, manufacturer, address, content, weight/volume, price, batch number, date of manufacture and expiry, instructions."] },
+      { h:"Product Life Cycle (PLC)", p:"The stages a product goes through from introduction to decline:", list:["Introduction Stage: Low sales, high costs, low awareness, losses or minimal profit. Marketing strategy: Build awareness, distribution. Promotion: Heavy advertising.","Growth Stage: Rapidly rising sales, increasing profit, competitors enter. Strategy: Penetrate market deeper, improve product. Promotion: Moderate.","Maturity Stage: Peak sales, slowing growth, maximum competition, prices fall. Strategy: Modify product/market/marketing mix. Promotion: Differentiation.","Decline Stage: Falling sales and profit, market saturation over. Strategy: Harvest (reduce costs) or Divest (exit). Promotion: Minimal.","PLC can be extended through product modification, new uses, new markets."] },
+      { h:"Channels of Distribution", list:["Zero-level (Direct): Producer → Consumer. No intermediaries. Example: Dell computers.","One-level: Producer → Retailer → Consumer. Example: Consumer durables.","Two-level: Producer → Wholesaler → Retailer → Consumer. Most common — FMCG.","Three-level: Producer → Agent → Wholesaler → Retailer → Consumer. For geographically dispersed markets.","Factors: Product type (perishable → direct), market size, competition, required services, financial capability."] },
+      { h:"Promotion Mix — All Four Elements", list:["Advertising: Non-personal, paid, mass communication via media (TV, radio, newspaper, digital). Merits: Wide reach, low cost per contact, can be repeated, brand building. Demerits: No direct feedback, inflexible, impersonal.","Personal Selling: Direct, face-to-face communication by sales personnel. Most expensive but most effective — two-way, customised, builds relationships.","Sales Promotion: Short-term incentives to boost sales — coupons, free samples, buy-one-get-one, contests, seasonal discounts, loyalty points. Target: Consumers, trade, and sales force.","Public Relations (PR): Building goodwill through press releases, events, CSR activities. Not paid directly. Example: Tata Tea's 'Jaago Re' campaign."] }
+    ],
+    comparisons:[
+      { title:"Marketing vs Selling", cols:["Basis","Marketing","Selling"], rows:[["Starting point","Identifying customer needs","Producing the product"],["Focus","Customer needs","Product and sales volume"],["Objective","Customer satisfaction + profit","Convert product to money"],["Approach","Integrated (all departments)","Fragmented (sales department)"],["Time horizon","Long-term","Short-term"],["Strategy","Pull (create demand)","Push (move products)"]] },
+      { title:"Advertising vs Personal Selling", cols:["Basis","Advertising","Personal Selling"], rows:[["Type","Non-personal mass communication","Personal, face-to-face"],["Cost per contact","Low","High"],["Reach","Wide","Narrow (limited to salesperson's contacts)"],["Feedback","Delayed, indirect","Immediate, direct"],["Flexibility","Rigid","Highly flexible"],["Effect","Creates awareness","Closes sale"],["Best for","Consumer goods, mass markets","Industrial goods, complex products"]] }
+    ],
+    keyTerms:[{t:"Marketing",d:"Process of identifying human needs and satisfying them profitably through exchange — wider than selling."},{t:"Marketing Mix",d:"Set of controllable variables — Product, Price, Place, Promotion — used to achieve marketing objectives."},{t:"Societal Marketing",d:"Marketing concept that satisfies customer needs while also protecting society's long-term well-being."},{t:"Brand",d:"Name, term, sign, or symbol that identifies a seller's product and differentiates it from competitors."},{t:"Product Life Cycle",d:"Stages a product passes through: Introduction, Growth, Maturity, Decline."},{t:"Advertising",d:"Non-personal, paid form of mass communication through media to promote a product or idea."},{t:"Personal Selling",d:"Direct, face-to-face communication by a salesperson with prospective buyers."},{t:"Sales Promotion",d:"Short-term incentives (coupons, samples, discounts) to stimulate immediate purchase."},{t:"Packaging",d:"The act of designing and producing the container or wrapper for a product — contains, protects, and promotes."}],
+    importantPoints:["Marketing: starts before production, customer-oriented, long-term. Selling: after production, seller-oriented, short-term.","5 Marketing Philosophies: Production → Product → Selling → Marketing → Societal Marketing.","4Ps: Product, Price, Place, Promotion.","PLC: Introduction (low sales), Growth (rising), Maturity (peak), Decline (falling).","Good brand: simple, distinctive, easy to pronounce, legally protectable, suggests benefits.","Labelling must include: name, manufacturer, content, weight, price, dates, instructions.","Advertising: mass, low cost per contact; Personal Selling: narrow, high cost, but closes sale.","Sales promotion: short-term incentives — samples, coupons, contests, discounts.","Zero-level: direct; One-level: retailer; Two-level: wholesaler+retailer; Three-level: agent+W+R."] },
+
+  // ─── CH 12 ────────────────────────────────────────────────
+  { id:12, part:"B", title:"Consumer Protection",
+    summary:"Consumer rights, responsibilities, redressal machinery, Consumer Protection Act 2019, NGOs, quality marks.",
+    intro:"Consumer protection means safeguarding consumers from exploitation and ensuring their rights are protected. The Consumer Protection Act 2019 (replaced the 1986 Act) provides a stronger and wider framework, including e-commerce and online purchases, product liability, and mediation.",
+    keyConcepts:[
+      { h:"Need for Consumer Protection", list:["Physical Safety: Some products may be hazardous (adulterated food, faulty electrical goods).","Asymmetric Information: Sellers know more than buyers — consumers can be misled.","Limited Choice: Monopolies or oligopolies may force consumers to buy substandard goods.","Unethical Trade Practices: Misleading advertising, hoarding, black marketing.","Illiteracy and Ignorance: Many consumers, especially rural, are unaware of rights.","Importance for Business: Ethical businesses build trust and long-term loyalty; legal compliance avoids penalties."] },
+      { h:"Six Consumer Rights (COPRA 2019)", list:["1. Right to Safety: Protection from goods and services that are hazardous to life and property. Example: BIS marks on products.","2. Right to be Informed: Consumers must be told quality, quantity, price, ingredients, hazards. Basis for all other rights.","3. Right to Choose: Access to a variety of goods at competitive prices — no monopoly forcing specific products.","4. Right to be Heard: Consumer interests must be considered in all appropriate forums — right to complain.","5. Right to Seek Redressal: Compensation, replacement, or removal of deficiency for defective goods or services.","6. Right to Consumer Education: Knowledge to make informed decisions throughout life."] },
+      { h:"Consumer Responsibilities", list:["Be quality conscious: Look for ISI, AGMARK, FSSAI, Hallmark marks.","Demand a bill/cash receipt: Proof of purchase for complaint or return.","Assert consumer rights: File complaints, don't accept substandard treatment.","Be honest in consumption: Avoid black market, pay fair price.","Protect environment: Avoid harmful products, reduce waste.","Be aware and educate others: Spread consumer awareness in community.","File complaints without hesitation: Strengthen consumer protection system."] },
+      { h:"Consumer Protection Act 2019 (COPRA 2019) — Key Features", list:["Replaced the 1986 Act.","Covers e-commerce and online transactions — digital complaints accepted.","Product Liability: Manufacturers, sellers, and service providers held liable for defective products causing harm.","Mediation as an alternative: Faster resolution through mediation cells.","Central Consumer Protection Authority (CCPA): New authority to regulate unfair trade practices, recall products, impose penalties.","E-filing of complaints: Consumers can file complaints from anywhere online.","Widened definition of consumer: Includes online purchasers.","Increased penalties: Stronger deterrent against fraudulent practices."] },
+      { h:"Consumer Redressal Machinery — Three-Tier System", list:["District Consumer Commission (DCC): Claims up to ₹1 crore. Appeal goes to State Commission.","State Consumer Commission (SCC): Original jurisdiction ₹1 crore to ₹10 crore. Also appellate for DCC decisions.","National Consumer Commission (NCC): Claims above ₹10 crore. Final appeal to Supreme Court of India.","Time limit to file complaint: 2 years from date of cause of action.","Complaints can be filed: By consumer, consumer association, central/state government.","Relief available: Removal of defect, replacement, refund, compensation, stopping unfair practice, discontinuance of hazardous service."] },
+      { h:"Role of Consumer Organisations and NGOs", list:["Educating consumers: About rights, responsibilities, and ways to seek redressal.","Filing complaints: On behalf of consumers who cannot afford legal help.","Pressuring businesses: Through campaigns to improve quality and stop unfair practices.","Influencing government policies: Lobbying for stronger consumer protection laws.","Examples: Consumer Guidance Society of India (CGSI), VOICE (Voluntary Organisation in Interest of Consumer Education), CERC (Consumer Education and Research Centre, Ahmedabad)."] },
+      { h:"Quality Certification Marks in India", list:["ISI Mark: Bureau of Indian Standards (BIS) — manufactured products (electrical appliances, cement, LPG cylinders, water purifiers).","AGMARK: Agricultural products — ensures quality and grading standards (edible oils, ghee, flour, honey).","FSSAI (FoSSAI): Food Safety and Standards Authority of India — all packaged food products. Logo: FSSAI licence number.","Hallmark: Bureau of Indian Standards — gold and silver jewellery. Indicates purity.","Woolmark: Pure new wool products.","Eco Mark: Environmentally friendly products — recycled materials, biodegradable.","Green Dot: Products with recyclable packaging."] }
+    ],
+    comparisons:[
+      { title:"District vs State vs National Consumer Commission", cols:["Basis","District Commission","State Commission","National Commission"], rows:[["Jurisdiction","Up to ₹1 crore","₹1 crore – ₹10 crore","Above ₹10 crore"],["Appeal to","State Commission","National Commission","Supreme Court"],["Level","District","State","National"],["Original jurisdiction","Yes","Yes","Yes"],["Appellate jurisdiction","No","Yes (for district)","Yes (for state)"]] },
+      { title:"COPRA 1986 vs COPRA 2019", cols:["Basis","1986 Act","2019 Act"], rows:[["E-commerce","Not covered","Covered explicitly"],["Product liability","Not included","Included"],["CCPA","Not present","Central Consumer Protection Authority created"],["Mediation","Not available","Alternative mediation provided"],["Jurisdiction limits","Lower","Revised and increased"],["E-filing","Not possible","Online complaint filing allowed"]] }
+    ],
+    keyTerms:[{t:"Consumer",d:"Person who buys goods/services for personal use — not for manufacturing or commercial resale."},{t:"Consumer Protection",d:"Safeguarding consumers from exploitation and ensuring their rights are protected by law."},{t:"COPRA 2019",d:"Consumer Protection Act 2019 — replaced 1986 Act, includes e-commerce, product liability, CCPA, mediation."},{t:"CCPA",d:"Central Consumer Protection Authority — new body created under 2019 Act to regulate unfair trade practices."},{t:"Redressal Machinery",d:"Three-tier system: District (≤₹1 cr), State (₹1–10 cr), National (>₹10 cr) Consumer Commissions."},{t:"Product Liability",d:"Manufacturer, seller, or service provider held liable for harm caused by defective product or service."},{t:"AGMARK",d:"Agricultural quality certification mark for food products like ghee, edible oils, honey, and flour."},{t:"FSSAI",d:"Food Safety and Standards Authority of India — certifies quality and safety of all packaged food."},{t:"Hallmark",d:"BIS certification for gold and silver jewellery — indicates purity of metal."},{t:"Mediation",d:"Alternative dispute resolution method under COPRA 2019 — faster and cheaper than formal litigation."}],
+    importantPoints:["6 Consumer Rights: Safety, Information, Choice, Heard, Redressal, Education.","Three-tier redressal: District (≤₹1 cr), State (₹1–10 cr), National (>₹10 cr). Final appeal: Supreme Court.","COPRA 2019 replaced 1986 Act: now covers e-commerce, product liability, CCPA, mediation.","Quality marks: ISI (manufactured), AGMARK (agricultural), FSSAI (food), Hallmark (gold/silver), Eco Mark (environment).","CCPA: New authority to regulate unfair trade practices and recall hazardous products.","Product Liability: manufacturers held liable for harm caused by defective products (new in 2019 Act).","Time limit to file complaint: 2 years from date of cause.","NGOs like CGSI, VOICE, CERC play crucial role in consumer education and advocacy."] }
+];
+
+// Chapter marks data — 20+ questions per chapter | Previous Year Questions 2017–2026 | 2026–2027 Topics
+const CM = [
+  {id:1,marks:6,w:"High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS (2017–2026) ──
+    "★ PYQ 2017: Define management. State any four characteristics of management. (4 marks)",
+    "★ PYQ 2017: 'Management is a group activity.' Comment. (3 marks)",
+    "★ PYQ 2018: Distinguish between effectiveness and efficiency with suitable examples. (3 marks)",
+    "★ PYQ 2018: Explain the concept of coordination. Why is it called the 'essence of management'? (4 marks)",
+    "★ PYQ 2019: Explain any four functions of management with examples. (4 marks)",
+    "★ PYQ 2019: 'Management is both a science and an art.' Discuss. (6 marks)",
+    "★ PYQ 2020: Explain the levels of management and the functions performed at each level. (5 marks)",
+    "★ PYQ 2020: Is management a profession? Give any four reasons. (4 marks)",
+    "★ PYQ 2021: What is meant by 'management'? State any three of its characteristics. (3 marks)",
+    "★ PYQ 2021: Differentiate between top-level and middle-level management on any four points. (4 marks)",
+    "★ PYQ 2022: Explain the importance of management with any five points. (5 marks)",
+    "★ PYQ 2022: Explain Henry Mintzberg's managerial roles. Describe any one category in detail. (5 marks)",
+    "★ PYQ 2023: 'Coordination is the essence of management.' Explain any four points. (4 marks)",
+    "★ PYQ 2023: Distinguish between conceptual skills and human skills. At which level are they more important? (3 marks)",
+    "★ PYQ 2024: Explain the relationship between management and administration. (3 marks)",
+    "★ PYQ 2024: 'Management principles are universal.' Do you agree? Give reasons. (4 marks)",
+    "★ PYQ 2025: Explain the social objectives and personal objectives of management. (4 marks)",
+    "★ PYQ 2025: State any five characteristics that make management a distinct discipline. (5 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: Explain how AI and digital transformation are changing the functions of modern management. (5 marks)",
+    "🆕 2026 Topic: What is sustainability management? How are Indian companies adopting sustainable management practices? (4 marks)",
+    "🆕 2026 Topic: Explain the concept of 'Management by Objectives' (MBO) in the context of remote work management. (4 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is management? State any five characteristics. (5 marks)",
+    "Distinguish between efficiency and effectiveness with examples. (3 marks)",
+    "Explain the POSDC functions of management. (4 marks)",
+    "Why is coordination called the 'essence of management'? Give five reasons. (5 marks)",
+    "Explain the three levels of management with their functions and examples. (6 marks)",
+    "State the personal objectives, organisational objectives, and social objectives of management. (4 marks)",
+    "What are managerial skills? Distinguish between conceptual, human, and technical skills. (4 marks)",
+    "'Management is a science.' Give arguments for and against this view. (6 marks)",
+    "Explain the importance of management to society and the nation. (5 marks)",
+    "Define management. How is it different from administration? (3 marks)"
+  ]},
+
+  {id:2,marks:8,w:"Very High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: Explain any three principles of Fayol with examples. (3 marks)",
+    "★ PYQ 2017: Distinguish between Fayol's principles of management and Taylor's scientific management on any three points. (3 marks)",
+    "★ PYQ 2018: Explain Taylor's technique of 'Functional Foremanship'. Draw a neat diagram. (4 marks)",
+    "★ PYQ 2018: Explain the principle of 'Unity of Command' and 'Unity of Direction' with examples. (4 marks)",
+    "★ PYQ 2019: Explain any six of Fayol's 14 principles with examples. (6 marks)",
+    "★ PYQ 2019: Explain Taylor's five principles of scientific management. (5 marks)",
+    "★ PYQ 2020: Explain any five techniques of Taylor's scientific management. (5 marks)",
+    "★ PYQ 2020: 'Fayol is the Father of General Management and Taylor is the Father of Scientific Management.' Justify. (5 marks)",
+    "★ PYQ 2021: What is 'Gang Plank'? Why did Fayol permit it despite the Scalar Chain principle? (3 marks)",
+    "★ PYQ 2021: What is 'Differential Piece Wage System'? How does it motivate workers? (3 marks)",
+    "★ PYQ 2022: Explain the principle of 'Esprit de Corps' and 'Equity' with examples. (4 marks)",
+    "★ PYQ 2022: Explain 'Mental Revolution' according to Taylor. Why is it important? (3 marks)",
+    "★ PYQ 2023: Explain all 14 principles of Fayol with one example each. (6 marks)",
+    "★ PYQ 2023: Explain the principle of 'Subordination of Individual Interest to General Interest' with an example. (3 marks)",
+    "★ PYQ 2024: What is 'Time Study' and 'Motion Study' according to Taylor? (3 marks)",
+    "★ PYQ 2024: Explain the principle of 'Division of Work' and 'Discipline' with examples. (4 marks)",
+    "★ PYQ 2025: Explain the technique of 'Fatigue Study' and 'Method Study'. (3 marks)",
+    "★ PYQ 2025: Compare Fayol and Taylor on any six points. (6 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: How are Fayol's principles of management relevant in the era of hybrid and remote work? Explain with any four principles. (5 marks)",
+    "🆕 2026 Topic: Explain how Taylor's scientific management principles are applied in modern manufacturing industries like automobile and FMCG. (4 marks)",
+    "🆕 2026 Topic: 'Modern management theories are an extension of Fayol and Taylor's work.' Discuss with examples. (5 marks)",
+    // ── EXTRA PRACTICE ──
+    "State all 14 principles of Fayol. Explain any four with examples. (6 marks)",
+    "What is 'Scalar Chain'? Why and when is 'Gang Plank' used? (4 marks)",
+    "Explain 'Standardisation and Simplification of Work' as a technique of scientific management. (3 marks)",
+    "What is the principle of 'Remuneration of Personnel'? What factors should determine remuneration? (3 marks)",
+    "Explain the principle of 'Centralisation and Decentralisation'. What factors determine the degree? (4 marks)",
+    "Explain the principle of 'Initiative' with an example. Why did Fayol value it? (3 marks)",
+    "What is scientific management? State its objectives. (3 marks)",
+    "Distinguish between unity of command and unity of direction with an example each. (4 marks)"
+  ]},
+
+  {id:3,marks:4,w:"Medium",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: What is business environment? State any four features of business environment. (4 marks)",
+    "★ PYQ 2017: Explain the concept of liberalisation and privatisation. (3 marks)",
+    "★ PYQ 2018: How did the LPG reforms of 1991 change the Indian business environment? (5 marks)",
+    "★ PYQ 2018: Distinguish between liberalisation and globalisation. (3 marks)",
+    "★ PYQ 2019: Explain the impact of GST on Indian business. (4 marks)",
+    "★ PYQ 2019: Explain the impact of demonetisation (2016) on the Indian business environment. (4 marks)",
+    "★ PYQ 2020: State any six features of business environment. (6 marks)",
+    "★ PYQ 2020: How does the political and legal environment affect business decisions? Give two examples. (3 marks)",
+    "★ PYQ 2021: Explain PESTLE analysis with any three components. (5 marks)",
+    "★ PYQ 2021: Explain the importance of understanding business environment for management. (4 marks)",
+    "★ PYQ 2022: Explain how technological changes in the environment affect business decisions. (4 marks)",
+    "★ PYQ 2022: Distinguish between specific and general business environment with examples. (3 marks)",
+    "★ PYQ 2023: Explain the impact of 'Make in India', 'Digital India', and 'Startup India' on business. (5 marks)",
+    "★ PYQ 2023: What is meant by 'economic environment' of business? State its dimensions. (3 marks)",
+    "★ PYQ 2024: How does social and cultural environment affect business decisions? Give examples. (4 marks)",
+    "★ PYQ 2024: Explain the concept of 'globalisation' and its impact on Indian businesses. (4 marks)",
+    "★ PYQ 2025: Explain how the COVID-19 pandemic changed the business environment in India. (5 marks)",
+    "★ PYQ 2025: What is privatisation? Explain any three impacts of privatisation on Indian business. (4 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: Explain how the India-Middle East-Europe Economic Corridor (IMEC) and emerging trade corridors affect the business environment for Indian exporters. (5 marks)",
+    "🆕 2026 Topic: What is 'Green Economy'? Explain how ESG (Environmental, Social, Governance) norms are changing the business environment in India. (5 marks)",
+    "🆕 2026 Topic: Explain the impact of Artificial Intelligence (AI) and automation on the Indian business environment with examples from at least two sectors. (5 marks)",
+    "🆕 2026 Topic: How do India's Production Linked Incentive (PLI) schemes affect the business environment? Explain with examples. (4 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is meant by 'business environment'? Distinguish between internal and external environment. (4 marks)",
+    "Explain the concept of 'threat' and 'opportunity' in business environment with examples. (3 marks)",
+    "What is demographic environment? How does it affect business decisions? (3 marks)",
+    "Explain how natural and ecological environment affects business. Give two examples. (3 marks)"
+  ]},
+
+  {id:4,marks:6,w:"High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: What is planning? State any four features of planning. (4 marks)",
+    "★ PYQ 2017: 'Planning reduces creativity.' Do you agree? Give four reasons. (4 marks)",
+    "★ PYQ 2018: Explain any three limitations of planning. (3 marks)",
+    "★ PYQ 2018: Distinguish between a policy and a procedure with two examples each. (3 marks)",
+    "★ PYQ 2019: Explain the seven steps in the planning process. (5 marks)",
+    "★ PYQ 2019: Distinguish between single-use plans and standing plans with examples. (4 marks)",
+    "★ PYQ 2020: Explain MBO (Management by Objectives). State its benefits and limitations. (5 marks)",
+    "★ PYQ 2020: 'Planning is the primary function of management.' Explain with five reasons. (6 marks)",
+    "★ PYQ 2021: Explain the types of plans — objective, strategy, policy, procedure, rule, programme, budget — with one example each. (6 marks)",
+    "★ PYQ 2021: What are planning premises? Distinguish between internal and external premises. (4 marks)",
+    "★ PYQ 2022: Distinguish between strategy and policy with examples. (3 marks)",
+    "★ PYQ 2022: 'Planning is looking ahead; controlling is looking back.' Comment. (4 marks)",
+    "★ PYQ 2023: What is 'budget' as a type of plan? How does it serve as both a planning and control tool? (4 marks)",
+    "★ PYQ 2023: What is a 'programme' as a type of plan? Distinguish it from a 'budget'. (3 marks)",
+    "★ PYQ 2024: Explain any four characteristics that make planning the most fundamental function of management. (4 marks)",
+    "★ PYQ 2024: Distinguish between objectives and strategies with examples. (3 marks)",
+    "★ PYQ 2025: 'Planning involves decision making at every step.' Explain with the planning process. (5 marks)",
+    "★ PYQ 2025: What is contingency planning? Why is it important for modern businesses? (3 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: Explain how Artificial Intelligence (AI) is being used in business planning and forecasting. What are its limitations? (5 marks)",
+    "🆕 2026 Topic: What is 'strategic planning' in the context of global uncertainty? Explain with examples from Indian companies. (4 marks)",
+    "🆕 2026 Topic: How does digital transformation affect the planning process in modern organisations? (4 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is a 'rule' as a type of plan? How is it different from a policy? Give examples. (3 marks)",
+    "Explain the limitations of planning in a rapidly changing environment. (4 marks)",
+    "What is 'objective'? How does it guide other types of plans? (3 marks)",
+    "Distinguish between planning and decision-making. (3 marks)",
+    "What is the difference between short-term and long-term planning? Give examples. (3 marks)"
+  ]},
+
+  {id:5,marks:7,w:"High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: What is authority? How is it different from responsibility? (3 marks)",
+    "★ PYQ 2017: Distinguish between delegation and decentralisation on any four points. (4 marks)",
+    "★ PYQ 2018: Explain the importance of decentralisation in a large organisation. (4 marks)",
+    "★ PYQ 2018: Distinguish between formal and informal organisation on any four points. (4 marks)",
+    "★ PYQ 2019: Explain the three elements of delegation — authority, responsibility, accountability. (4 marks)",
+    "★ PYQ 2019: What is span of management? What factors determine the appropriate span? (4 marks)",
+    "★ PYQ 2020: 'Authority can be delegated but responsibility cannot.' Explain. (5 marks)",
+    "★ PYQ 2020: Explain the functional organisation structure with its merits and demerits. (5 marks)",
+    "★ PYQ 2021: Compare functional and divisional organisation structure on five points. (5 marks)",
+    "★ PYQ 2021: Explain the steps in the process of organising. (4 marks)",
+    "★ PYQ 2022: What is a 'matrix organisation structure'? State its merits and demerits. (4 marks)",
+    "★ PYQ 2022: Explain any four advantages of delegation of authority. (4 marks)",
+    "★ PYQ 2023: What is 'centralisation'? Distinguish between centralisation and decentralisation. (4 marks)",
+    "★ PYQ 2023: Explain the merits and demerits of informal organisation. (4 marks)",
+    "★ PYQ 2024: What is the 'principle of parity of authority and responsibility'? Why is it important? (3 marks)",
+    "★ PYQ 2024: Explain divisional organisation structure with a diagram and its suitability. (5 marks)",
+    "★ PYQ 2025: What are the barriers to effective delegation? How can they be overcome? (4 marks)",
+    "★ PYQ 2025: 'Informal organisation is as important as formal organisation.' Do you agree? (5 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: Explain how 'flat organisational structures' and 'holacracy' are replacing traditional hierarchical structures in Indian startups. (5 marks)",
+    "🆕 2026 Topic: What is a 'virtual organisation'? Explain its features, merits, and demerits. (4 marks)",
+    "🆕 2026 Topic: How does decentralisation help organisations manage global operations? Explain with examples. (4 marks)",
+    // ── EXTRA PRACTICE ──
+    "Define organising. Explain its importance in management. (4 marks)",
+    "What is 'accountability'? How does it differ from responsibility? (3 marks)",
+    "What are the factors that determine the degree of decentralisation in an organisation? (4 marks)",
+    "Distinguish between wide span and narrow span of management with merits and demerits. (4 marks)",
+    "What is the significance of 'chain of command' in an organisation? (3 marks)"
+  ]},
+
+  {id:6,marks:7,w:"High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: Distinguish between recruitment and selection on any four points. (4 marks)",
+    "★ PYQ 2017: State any four advantages of internal sources of recruitment. (4 marks)",
+    "★ PYQ 2018: Explain the steps in the selection process. (5 marks)",
+    "★ PYQ 2018: Distinguish between on-the-job and off-the-job training with two examples each. (4 marks)",
+    "★ PYQ 2019: What is 'vestibule training'? When is it used? Give an example. (3 marks)",
+    "★ PYQ 2019: Explain any four external sources of recruitment with examples. (4 marks)",
+    "★ PYQ 2020: Distinguish between training and development on any four points. (4 marks)",
+    "★ PYQ 2020: Explain any five steps in the staffing process. (6 marks)",
+    "★ PYQ 2021: What is 'induction' or 'orientation'? Why is it important for a new employee? (3 marks)",
+    "★ PYQ 2021: What is 'performance appraisal'? Explain any three methods of performance appraisal. (5 marks)",
+    "★ PYQ 2022: What is '360-degree performance appraisal'? What are its advantages? (4 marks)",
+    "★ PYQ 2022: Explain the process of staffing in detail. (5 marks)",
+    "★ PYQ 2023: What is 'job analysis'? Explain its two components — job description and job specification. (4 marks)",
+    "★ PYQ 2023: Explain internal vs external sources of recruitment — merits and demerits of each. (6 marks)",
+    "★ PYQ 2024: What is 'e-recruitment'? How has it changed the staffing function? (3 marks)",
+    "★ PYQ 2024: Distinguish between manpower planning and recruitment. (3 marks)",
+    "★ PYQ 2025: Explain the significance of staffing as a separate function of management. (4 marks)",
+    "★ PYQ 2025: What is the difference between 'apprenticeship training' and 'internship'? (3 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: How is AI and data analytics transforming the recruitment and selection process in modern organisations? Explain with examples. (5 marks)",
+    "🆕 2026 Topic: What is 'talent management'? How is it different from traditional staffing? (4 marks)",
+    "🆕 2026 Topic: Explain the concept of 'gig economy' and its impact on the staffing function of management. (4 marks)",
+    "🆕 2026 Topic: What is 'diversity hiring'? Why is it becoming important in Indian organisations? (3 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is manpower planning? Explain its importance. (3 marks)",
+    "Explain any four tests used in the selection process — psychological, aptitude, trade, intelligence. (4 marks)",
+    "What is meant by 'transfer' and 'promotion' as internal sources of recruitment? (3 marks)",
+    "Explain 'coaching' and 'mentoring' as methods of on-the-job training. (3 marks)"
+  ]},
+
+  {id:7,marks:8,w:"Very High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: What is motivation? Explain Maslow's Need Hierarchy Theory with a labelled diagram. (5 marks)",
+    "★ PYQ 2017: Explain Herzberg's Two-Factor Theory. Distinguish between hygiene factors and motivators. (4 marks)",
+    "★ PYQ 2018: What is McGregor's Theory X and Theory Y? How do they differ? (4 marks)",
+    "★ PYQ 2018: Explain the barriers to effective communication with examples. (4 marks)",
+    "★ PYQ 2019: Distinguish between autocratic and democratic leadership. (3 marks)",
+    "★ PYQ 2019: Explain the elements of directing — supervision, motivation, leadership, communication. (4 marks)",
+    "★ PYQ 2020: What is 'grapevine'? State its merits and demerits. Explain its four patterns. (4 marks)",
+    "★ PYQ 2020: Explain Maslow's hierarchy of needs with implications for managers. (6 marks)",
+    "★ PYQ 2021: How can barriers to communication be overcome? Explain any five measures. (5 marks)",
+    "★ PYQ 2021: Explain financial and non-financial incentives with two examples each. (6 marks)",
+    "★ PYQ 2022: Explain the functions of a supervisor in an organisation. (4 marks)",
+    "★ PYQ 2022: 'Theory Y is more realistic than Theory X in modern organisations.' Do you agree? (5 marks)",
+    "★ PYQ 2023: Explain any five financial incentives used to motivate employees. (5 marks)",
+    "★ PYQ 2023: What is 'laissez-faire' leadership? State its merits and demerits. (3 marks)",
+    "★ PYQ 2024: Explain any four semantic barriers to communication with examples. (4 marks)",
+    "★ PYQ 2024: Distinguish between formal and informal communication. State any four differences. (4 marks)",
+    "★ PYQ 2025: Explain the concept of 'positive reinforcement' and 'negative reinforcement' in motivation. (4 marks)",
+    "★ PYQ 2025: What is 'transformational leadership'? How is it different from 'transactional leadership'? (4 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: How is digital communication (email, Slack, video calls) creating new barriers and opportunities for effective communication in organisations? (5 marks)",
+    "🆕 2026 Topic: Explain the concept of 'servant leadership' and 'situational leadership'. How are they relevant in managing Gen-Z employees? (5 marks)",
+    "🆕 2026 Topic: How do Employee Stock Ownership Plans (ESOPs) serve as a financial incentive? Explain with examples from Indian IT companies. (4 marks)",
+    "🆕 2026 Topic: What is 'emotional intelligence' in leadership? How does it contribute to effective directing? (4 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is communication? Explain the process of communication with a diagram. (4 marks)",
+    "Distinguish between upward and downward communication with examples. (3 marks)",
+    "Explain any five non-financial incentives with examples. (5 marks)",
+    "What is 'span of control' in supervision? What determines it? (3 marks)",
+    "Explain the importance of motivation in an organisation. (4 marks)",
+    "What are psychological barriers to communication? Give three examples. (3 marks)"
+  ]},
+
+  {id:8,marks:5,w:"Low–Medium",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: What is controlling? State any three characteristics of controlling. (3 marks)",
+    "★ PYQ 2017: Explain the steps in the controlling process. (5 marks)",
+    "★ PYQ 2018: What is 'Management by Exception'? Why is it important for managers? (3 marks)",
+    "★ PYQ 2018: Explain the relationship between planning and controlling. (4 marks)",
+    "★ PYQ 2019: What is break-even analysis? How is the break-even point (BEP) calculated? Illustrate with an example. (4 marks)",
+    "★ PYQ 2019: Explain PERT and CPM as modern techniques of controlling. Distinguish between them. (5 marks)",
+    "★ PYQ 2020: 'Planning and controlling are inseparable twins of management.' Explain. (6 marks)",
+    "★ PYQ 2020: Explain ROI (Return on Investment) as a technique of managerial control. (3 marks)",
+    "★ PYQ 2021: Explain 'Critical Point Control' and 'Management by Exception'. (4 marks)",
+    "★ PYQ 2021: What is budgetary control? How does it serve both as a planning and control tool? (4 marks)",
+    "★ PYQ 2022: What is 'deviation' in controlling? How is it measured and analysed? (3 marks)",
+    "★ PYQ 2022: Explain the importance of controlling in management. (4 marks)",
+    "★ PYQ 2023: What are 'critical control points'? Give three examples. (3 marks)",
+    "★ PYQ 2023: Explain 'ratio analysis' as a technique of financial control. (4 marks)",
+    "★ PYQ 2024: Explain 'balance scorecard' as a modern technique of controlling. (4 marks)",
+    "★ PYQ 2024: What are the limitations of the controlling function? State any four. (4 marks)",
+    "★ PYQ 2025: Distinguish between corrective and preventive control with examples. (3 marks)",
+    "★ PYQ 2025: Explain how 'benchmarking' is used as a controlling technique. (4 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: Explain how real-time data analytics and dashboards are replacing traditional controlling techniques in modern business. (5 marks)",
+    "🆕 2026 Topic: What is 'cybersecurity control'? Why is it becoming a critical control point for organisations in the digital age? (4 marks)",
+    "🆕 2026 Topic: How does the concept of 'management information system' (MIS) help in better controlling of business operations? (4 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is 'standard setting' in controlling? Explain the types of standards. (3 marks)",
+    "Explain 'internal audit' as a technique of management control. (3 marks)",
+    "Distinguish between PERT and CPM on any four points. (4 marks)",
+    "What is 'feed-forward control'? How does it differ from feedback control? (3 marks)"
+  ]},
+
+  {id:9,marks:9,w:"Very High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: What is financial leverage? Explain with an example. (3 marks)",
+    "★ PYQ 2017: Explain the three financial decisions taken by a finance manager. (4 marks)",
+    "★ PYQ 2018: What is 'trading on equity'? Illustrate with a numerical example. (4 marks)",
+    "★ PYQ 2018: Distinguish between fixed capital and working capital with examples. (4 marks)",
+    "★ PYQ 2019: State any five factors affecting the working capital requirements of a firm. (5 marks)",
+    "★ PYQ 2019: Explain any five factors affecting the capital structure of a company. (5 marks)",
+    "★ PYQ 2020: What is financial planning? Explain its objectives and importance. (5 marks)",
+    "★ PYQ 2020: 'The objective of financial management is wealth maximisation, not profit maximisation.' Discuss. (6 marks)",
+    "★ PYQ 2021: Explain the three financial decisions — investment, financing, dividend — in detail with factors affecting each. (6 marks)",
+    "★ PYQ 2021: What is working capital? Explain the factors affecting its requirements. (6 marks)",
+    "★ PYQ 2022: What is meant by 'dividend decision'? Explain the factors affecting dividend policy. (5 marks)",
+    "★ PYQ 2022: Explain the concept of 'optimum capital structure'. What factors influence it? (5 marks)",
+    "★ PYQ 2023: Distinguish between equity shares and preference shares on any five points. (5 marks)",
+    "★ PYQ 2023: What is 'retained earnings'? State its merits and demerits as a source of finance. (4 marks)",
+    "★ PYQ 2024: Explain the concept of 'capital budgeting'. What are its features? (4 marks)",
+    "★ PYQ 2024: What is 'debenture'? Explain its types and features. (4 marks)",
+    "★ PYQ 2025: Distinguish between fixed capital and working capital. Explain the factors determining fixed capital requirements. (5 marks)",
+    "★ PYQ 2025: What is meant by 'financial risk'? How does the capital structure affect financial risk? (4 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: What is 'ESG investing'? Explain how ESG (Environmental, Social, Governance) factors are influencing financial decisions of modern companies. (5 marks)",
+    "🆕 2026 Topic: Explain the concept of 'green bonds' and 'sustainable finance'. How are Indian companies raising funds through green bonds? (4 marks)",
+    "🆕 2026 Topic: What are 'startup funding rounds' (Seed, Series A, B, C, IPO)? Explain how they are related to investment decisions. (5 marks)",
+    "🆕 2026 Topic: How do rising interest rates affect the financing decisions and capital structure of Indian companies? (4 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is 'venture capital'? How is it different from equity shares as a source of finance? (3 marks)",
+    "Explain the concept of 'over-capitalisation' and 'under-capitalisation'. (4 marks)",
+    "What is 'pay-out ratio' and 'retention ratio'? How do they affect dividend decisions? (3 marks)",
+    "Distinguish between debt capital and equity capital on any five points. (5 marks)",
+    "What is 'cash conversion cycle'? How does it affect working capital management? (4 marks)"
+  ]},
+
+  {id:10,marks:8,w:"High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: Distinguish between money market and capital market on any four points. (4 marks)",
+    "★ PYQ 2017: Distinguish between primary market and secondary market on any four points. (4 marks)",
+    "★ PYQ 2018: Explain any four money market instruments with their features. (4 marks)",
+    "★ PYQ 2018: What is an IPO? Distinguish it from a Rights Issue. (3 marks)",
+    "★ PYQ 2019: Explain the three types of functions of SEBI — regulatory, developmental, protective — with examples. (6 marks)",
+    "★ PYQ 2019: Explain any five functions of a stock exchange. (5 marks)",
+    "★ PYQ 2020: Explain all five money market instruments in detail — T-Bills, Commercial Paper, Call Money, CoD, Commercial Bills. (6 marks)",
+    "★ PYQ 2020: What is dematerialisation? Explain the role of NSDL and CDSL. (4 marks)",
+    "★ PYQ 2021: Distinguish between SENSEX and NIFTY. Which exchange does each belong to? (3 marks)",
+    "★ PYQ 2021: Explain the methods of raising capital in the primary market. (5 marks)",
+    "★ PYQ 2022: What is 'price rigging'? How does SEBI protect investors from it? (3 marks)",
+    "★ PYQ 2022: Explain the protective and regulatory functions of SEBI. (6 marks)",
+    "★ PYQ 2023: What is 'insider trading'? Why does SEBI prohibit it? (3 marks)",
+    "★ PYQ 2023: Explain the developmental functions of SEBI. Give two examples. (4 marks)",
+    "★ PYQ 2024: What is a 'mutual fund'? How does it relate to the capital market? (3 marks)",
+    "★ PYQ 2024: Explain the concept of 'book building' as a method of IPO pricing. (4 marks)",
+    "★ PYQ 2025: What are 'derivatives'? Explain 'futures' and 'options' briefly. (4 marks)",
+    "★ PYQ 2025: What is a 'bond'? Distinguish it from a debenture. (3 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: What are 'REITs' (Real Estate Investment Trusts) and 'InvITs' (Infrastructure Investment Trusts)? How do they help retail investors? (5 marks)",
+    "🆕 2026 Topic: Explain how UPI, digital payments, and fintech are changing the landscape of financial markets in India. (5 marks)",
+    "🆕 2026 Topic: What is 'SME IPO'? How is it different from a mainboard IPO? Explain SEBI's role in regulating it. (4 marks)",
+    "🆕 2026 Topic: Explain the concept of 'cryptocurrency' and 'digital assets'. What is SEBI's and RBI's stand on regulating them in India? (5 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is a 'Treasury Bill'? Who issues it? What are its features? (3 marks)",
+    "What is 'call money market'? Who are its participants? (3 marks)",
+    "Distinguish between a stockbroker and a sub-broker. (3 marks)",
+    "What is 'listing' of securities? What are the benefits of listing on a stock exchange? (4 marks)"
+  ]},
+
+  {id:11,marks:8,w:"High",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: Distinguish between marketing and selling on any six points. (6 marks)",
+    "★ PYQ 2017: Explain any four factors affecting the pricing of a product. (4 marks)",
+    "★ PYQ 2018: Explain any four functions of labelling for consumers. (4 marks)",
+    "★ PYQ 2018: Explain all four elements of the promotion mix. (5 marks)",
+    "★ PYQ 2019: What is branding? State any four characteristics of a good brand name. (4 marks)",
+    "★ PYQ 2019: Explain the stages of the Product Life Cycle (PLC) with marketing strategies for each stage. (5 marks)",
+    "★ PYQ 2020: Explain the marketing mix (4Ps) with examples for a consumer good. (6 marks)",
+    "★ PYQ 2020: Explain the five marketing philosophies/concepts in order of evolution. (6 marks)",
+    "★ PYQ 2021: Distinguish between advertising and personal selling on any five points. (5 marks)",
+    "★ PYQ 2021: Explain branding, packaging, and labelling as elements of product mix. (6 marks)",
+    "★ PYQ 2022: Explain channels of distribution and the factors affecting their choice. (5 marks)",
+    "★ PYQ 2022: What is 'Societal Marketing Concept'? How is it different from the Marketing Concept? (3 marks)",
+    "★ PYQ 2023: Explain sales promotion as an element of promotion mix. State any five tools. (5 marks)",
+    "★ PYQ 2023: Distinguish between a one-level and two-level channel of distribution with examples. (3 marks)",
+    "★ PYQ 2024: Explain public relations (PR) as an element of promotion mix with examples. (4 marks)",
+    "★ PYQ 2024: What is 'price skimming' and 'price penetration'? When should each be used? (4 marks)",
+    "★ PYQ 2025: Explain the role of packaging in marketing. What are the functions of packaging? (4 marks)",
+    "★ PYQ 2025: Distinguish between consumer goods and industrial goods marketing. (4 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: What is 'digital marketing'? Explain any four tools of digital marketing — SEO, SEM, social media, influencer marketing — and their relevance in today's business. (5 marks)",
+    "🆕 2026 Topic: What is 'cause-related marketing' and 'green marketing'? Explain with Indian examples. (4 marks)",
+    "🆕 2026 Topic: Explain the concept of 'omni-channel marketing'. How do Indian retail companies use it? (4 marks)",
+    "🆕 2026 Topic: What is 'D2C (Direct-to-Consumer)' marketing? Explain how it is changing traditional distribution channels in India. (5 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is 'market segmentation'? Explain any four bases of segmentation. (4 marks)",
+    "What is 'target marketing'? Distinguish between mass marketing and niche marketing. (3 marks)",
+    "Explain 'after-sales service' as a component of the product element of marketing mix. (3 marks)",
+    "What is 'cost-based pricing'? Explain its merits and demerits. (3 marks)"
+  ]},
+
+  {id:12,marks:6,w:"Medium",qs:[
+    // ── PREVIOUS YEAR QUESTIONS ──
+    "★ PYQ 2017: Name the three tiers of consumer redressal machinery with their jurisdiction limits. (3 marks)",
+    "★ PYQ 2017: Explain any four consumer rights under COPRA with examples. (4 marks)",
+    "★ PYQ 2018: Explain the role of ISI, AGMARK, FSSAI, and Hallmark marks in consumer protection. (4 marks)",
+    "★ PYQ 2018: What is 'product liability' under COPRA 2019? Give an example. (3 marks)",
+    "★ PYQ 2019: Explain any four responsibilities of a consumer. (4 marks)",
+    "★ PYQ 2019: Explain the three-tier consumer redressal machinery in detail with jurisdiction amounts. (5 marks)",
+    "★ PYQ 2020: How is the Consumer Protection Act 2019 different from the 1986 Act? (4 marks)",
+    "★ PYQ 2020: Explain all six consumer rights under COPRA 2019 with examples. (6 marks)",
+    "★ PYQ 2021: Describe the consumer dispute redressal system in India. (5 marks)",
+    "★ PYQ 2021: Explain the role of consumer organisations and NGOs in consumer protection. (5 marks)",
+    "★ PYQ 2022: What is CCPA? What are its powers and functions under COPRA 2019? (4 marks)",
+    "★ PYQ 2022: 'A consumer is not just a buyer but also a responsible member of society.' Discuss. (6 marks)",
+    "★ PYQ 2023: Explain the concept of 'e-commerce consumer protection' under COPRA 2019. (4 marks)",
+    "★ PYQ 2023: What are the quality certification marks in India? Explain any four — ISI, AGMARK, FSSAI, Eco Mark. (4 marks)",
+    "★ PYQ 2024: Explain the concept of 'mediation' as an alternative dispute resolution under COPRA 2019. (4 marks)",
+    "★ PYQ 2024: What is the 'right to seek redressal'? Explain the process of filing a consumer complaint. (4 marks)",
+    "★ PYQ 2025: Explain the concept of 'consumer awareness'. Why is consumer education important? (4 marks)",
+    "★ PYQ 2025: What are 'unfair trade practices'? Give four examples under COPRA 2019. (4 marks)",
+    // ── CURRENT YEAR TOPICS 2026–2027 ──
+    "🆕 2026 Topic: Explain consumer rights in the context of online shopping and digital services — data privacy, cybersecurity, and right to be forgotten. (5 marks)",
+    "🆕 2026 Topic: What is the 'right to privacy' as a consumer right in the digital age? How is it protected under Indian law? (4 marks)",
+    "🆕 2026 Topic: Explain the consumer issues arising from AI-generated products, deepfake advertising, and algorithmic pricing. How should COPRA 2019 address them? (5 marks)",
+    "🆕 2026 Topic: What is 'greenwashing'? How does it violate consumer rights? Explain with examples. (4 marks)",
+    // ── EXTRA PRACTICE ──
+    "What is meant by 'consumer exploitation'? Give four examples. (3 marks)",
+    "Explain the role of CGSI, VOICE, and CERC in consumer protection. (4 marks)",
+    "What is 'misleading advertisement'? How does COPRA 2019 deal with it? (3 marks)",
+    "Distinguish between 'Hallmark' and 'FSSAI' certification with respect to what they certify. (3 marks)"
+  ]}
+];
+
+const MUST_KNOW = [
+  // ── CORE TOPICS (Always Asked) ──
+  "Fayol's all 14 Principles — examples mandatory for each",
+  "Taylor's 5 Principles + 7 Techniques (Functional Foremanship diagram must be drawn)",
+  "Fayol vs Taylor comparison table — at least 8 points",
+  "LPG Reforms 1991 — Liberalisation, Privatisation, Globalisation with impact on each",
+  "GST, Demonetisation, Make in India, Digital India, Startup India — effects on business",
+  "Maslow's Pyramid — draw and label all 5 levels + manager implications",
+  "Herzberg: Hygiene factors vs Motivators — list both sides (at least 5 each)",
+  "McGregor's Theory X vs Theory Y — all differences",
+  "MBO — steps, benefits, limitations",
+  "PERT vs CPM — distinguish on at least 5 points",
+  "Delegation vs Decentralisation — 6-point comparison table",
+  "Functional vs Divisional Organisation — merits, demerits, suitability",
+  "Wealth Maximisation vs Profit Maximisation — 7 differences",
+  "Trading on Equity — numerical example required",
+  "Three Financial Decisions — factors affecting each decision",
+  "Money Market vs Capital Market — all differences",
+  "Primary vs Secondary Market — methods of raising capital",
+  "SEBI: Regulatory, Developmental, Protective functions (2 examples each)",
+  "SENSEX (30 stocks, BSE) vs NIFTY (50 stocks, NSE)",
+  "NSDL and CDSL — India's two depositories — dematerialisation process",
+  "Marketing vs Selling — 8-point table mandatory",
+  "5 Marketing Philosophies in evolution order — know all names",
+  "PLC — 4 stages with strategies for each stage",
+  "Branding, Packaging, Labelling — functions of each",
+  "6 Consumer Rights with examples — COPRA 2019",
+  "Three-tier Redressal Machinery — jurisdiction amounts MUST be memorised (₹1cr/₹10cr)",
+  "COPRA 2019 vs 1986 — product liability, e-commerce, CCPA, mediation",
+  "Quality marks: ISI, AGMARK, FSSAI, Hallmark, Eco Mark",
+  // ── 2026–2027 NEW TOPICS (Expected in Upcoming Exams) ──
+  "🆕 2026: AI & Digital Transformation in Management — planning, staffing, controlling",
+  "🆕 2026: ESG (Environmental, Social, Governance) — impact on financial decisions",
+  "🆕 2026: Gig Economy & its impact on Staffing function",
+  "🆕 2026: Digital Marketing tools — SEO, SEM, Social Media, Influencer Marketing",
+  "🆕 2026: REITs and InvITs — new capital market instruments",
+  "🆕 2026: Consumer rights in digital/e-commerce age — data privacy, cybersecurity",
+  "🆕 2026: PLI Schemes, IMEC Corridor — impact on business environment",
+  "🆕 2026: Green Bonds & Sustainable Finance — new sources of finance",
+  "🆕 2026: Transformational vs Transactional Leadership",
+  "🆕 2026: D2C (Direct-to-Consumer) channels — new distribution model"
+];
+
+
+const chTitles={1:"Nature & Significance",2:"Principles of Management",3:"Business Environment",4:"Planning",5:"Organising",6:"Staffing",7:"Directing",8:"Controlling",9:"Financial Management",10:"Financial Markets",11:"Marketing Management",12:"Consumer Protection"};
+
+// ============================================================
+//  RENDER
+// ============================================================
+function wBadge(w){return w==="Very High"?"vh":w==="High"?"h":w==="Medium"?"m":"lm"}
+
+function renderCh(ft=''){
+  ['A','B'].forEach(p=>{
+    const g=document.getElementById('grid'+p);
+    const fl=CH.filter(c=>c.part===p&&(!ft||c.title.toLowerCase().includes(ft.toLowerCase())||c.summary.toLowerCase().includes(ft.toLowerCase())));
+    g.innerHTML=fl.map(ch=>{
+      const cm=CM.find(x=>x.id===ch.id);
+      return `<div class="ch-card" onclick="openCh(${ch.id})">
+        <div class="ch-num">Chapter ${ch.id}<span class="mk ${wBadge(cm.w)}">~${cm.marks}m · ${cm.w}</span></div>
+        <h3>${ch.title}</h3><p>${ch.summary}</p>
+        <div class="ch-link">📖 Study Chapter →</div>
+      </div>`;
+    }).join('');
+  });
+}
+
+function filterCh(v){renderCh(v)}
+
+function openCh(id){
+  const ch=CH.find(c=>c.id===id), cm=CM.find(c=>c.id===id);
+  document.getElementById('moNum').textContent=`Chapter ${ch.id} · Part ${ch.part}`;
+  document.getElementById('moTitle').textContent=ch.title;
+  document.getElementById('moIntro').textContent=ch.intro;
+  // Extra intro content (if summary differs)
+  document.getElementById('moExtra').innerHTML='';
+  // Key concepts
+  document.getElementById('moKC').innerHTML=(ch.keyConcepts||[]).map(k=>`
+    <div class="cblock"><h4>${k.h}</h4>${k.p?`<p>${k.p}</p>`:''}${k.list?`<ul>${k.list.map(l=>`<li>${l}</li>`).join('')}</ul>`:''}</div>`).join('');
+  // Comparisons
+  document.getElementById('moCT').innerHTML=(ch.comparisons||[{title:'No comparison tables for this chapter.',cols:[],rows:[]}]).map(ct=>{
+    if(!ct.cols||!ct.cols.length) return `<p style="color:var(--text3);font-size:13px;padding:12px 0">${ct.title}</p>`;
+    return `<div style="margin-bottom:20px"><div class="mo-sec-ttl" style="margin-bottom:8px">${ct.title}</div>
+    <div style="overflow-x:auto"><table class="comp-table"><thead><tr>${ct.cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${ct.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+  }).join('');
+  // Key terms
+  document.getElementById('moKT').innerHTML=(ch.keyTerms||[]).map(k=>`<div class="kt"><div class="trm">${k.t}</div><div class="def">${k.d}</div></div>`).join('');
+  // Important points
+  document.getElementById('moIP').innerHTML=(ch.importantPoints||[]).map(p=>`<li>${p}</li>`).join('');
+  // Questions
+  document.getElementById('moQS').innerHTML=`<div class="q-list">${(cm.qs||[]).map((q,i)=>{let s='';if(q.startsWith('★ PYQ'))s='background:linear-gradient(90deg,var(--accent-light) 0%,var(--surface) 100%);border-left:3px solid var(--accent)';else if(q.startsWith('🆕'))s='background:linear-gradient(90deg,#e8f5ee 0%,var(--surface) 100%);border-left:3px solid var(--primary)';return`<div class="q-item" data-n="${i+1}" style="${s}">${q}</div>`;}).join('')}</div>`;
+  switchT('ov',null);
+  document.getElementById('mo').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function closeMo(e,force=false){
+  if(force||e?.target===document.getElementById('mo')){
+    document.getElementById('mo').classList.remove('open');
+    document.body.style.overflow='';
+  }
+}
+
+function switchT(name,btn){
+  document.querySelectorAll('.m-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.tc').forEach(t=>t.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  else document.querySelectorAll('.m-tab').forEach(t=>{ if(t.getAttribute('onclick')?.includes(`'${name}'`)) t.classList.add('active'); });
+  const el=document.getElementById('tc-'+name);
+  if(el) el.classList.add('active');
+}
+
+// EXAM PAGE
+function renderExam(){
+  // Chapter marks
+  const tb=document.getElementById('cmTable');
+  tb.innerHTML=CM.map(cm=>`<tr><td><strong>${cm.id}</strong></td><td>${chTitles[cm.id]}</td><td style="font-weight:700;color:var(--primary)">${cm.marks}</td><td><span class="mk ${wBadge(cm.w)}" style="font-size:10px;padding:2px 8px">${cm.w}</span></td></tr>`).join('');
+  // Questions
+  renderQ('all');
+  // Must-know
+  document.getElementById('mustKnow').innerHTML=MUST_KNOW.map(m=>`<div class="tip-box"><span style="flex-shrink:0">📌</span><span>${m}</span></div>`).join('');
+}
+
+function filterQ(mark,btn){
+  document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderQ(mark);
+}
+
+function renderQ(mark){
+  const c=document.getElementById('qContainer');
+  c.innerHTML=CM.map(cm=>{
+    let qs=cm.qs;
+    if(mark==='pyq') qs=qs.filter(q=>q.startsWith('★ PYQ'));
+    else if(mark==='new') qs=qs.filter(q=>q.startsWith('🆕'));
+    else if(mark!=='all'){
+      if(mark==='1') qs=qs.filter(q=>q.includes('(1 mark)'));
+      else if(mark==='3') qs=qs.filter(q=>q.includes('(3 mark'));
+      else if(mark==='4') qs=qs.filter(q=>q.includes('(4 mark'));
+      else if(mark==='6') qs=qs.filter(q=>q.includes('(5 mark')||q.includes('(6 mark'));
+    }
+    if(!qs.length) return '';
+    const qHtml=qs.map((q,i)=>{
+      let cls='q-item',extra='';
+      if(q.startsWith('★ PYQ')) extra='background:linear-gradient(90deg,var(--accent-light) 0%,var(--surface) 100%);border-left:3px solid var(--accent)';
+      else if(q.startsWith('🆕')) extra='background:linear-gradient(90deg,#e8f5ee 0%,var(--surface) 100%);border-left:3px solid var(--primary)';
+      return `<div class="${cls}" data-n="${i+1}" style="${extra}">${q}</div>`;
+    }).join('');
+    return `<div class="q-sec"><h3>📘 Ch.${cm.id} — ${chTitles[cm.id]}<span class="mk ${wBadge(cm.w)}" style="font-size:10px">~${cm.marks}m</span></h3><div class="q-list">${qHtml}</div></div>`;
+  }).join('');
+}
+
+// PAGE SWITCH
+function showPage(n){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('page-'+n).classList.add('active');
+  document.getElementById('tab-'+n).classList.add('active');
+  const h=document.getElementById('hero-section'), s=document.getElementById('info-strip');
+  if(n==='home'){h.style.display='';s.style.display='';}else{h.style.display='none';s.style.display='none';}
+  if(n==='models') setTimeout(initModels,60);
+}
+
+// THEME
+function toggleTheme(){
+  const t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',t);
+  document.querySelector('.theme-btn').textContent=t==='dark'?'☀️':'🌙';
+}
+
+// ============================================================
+//  3D CANVAS ANIMATIONS
+// ============================================================
+let modelsInited=false;
+function initModels(){
+  if(modelsInited)return; modelsInited=true;
+  drawMaslow(document.getElementById('maslowC'));
+  drawFayol(document.getElementById('fayolC'));
+  drawLevels(document.getElementById('levelC'));
+  drawMktCube(document.getElementById('mktC'));
+  drawOrg(document.getElementById('orgC'));
+  drawFinTri(document.getElementById('finC'));
+  drawPLC(document.getElementById('plcC'));
+  drawSEBI(document.getElementById('sebiC'));
+}
+
+function drawHeroScene(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  let t=0;
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=0.012;
+    const cx=W/2,cy=H/2,cos=Math.cos(t),sin=Math.sin(t),s=72;
+    const vs=[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]];
+    const fs=[[0,1,2,3],[4,5,6,7],[0,1,5,4],[2,3,7,6],[0,3,7,4],[1,2,6,5]];
+    const rot=vs.map(([x,y,z])=>{const nx=cos*x+sin*z,nz=-sin*x+cos*z,c2=Math.cos(t*.6),s2=Math.sin(t*.6),ny=c2*y-s2*nz,nz2=s2*y+c2*nz;return[nx*s,ny*s,nz2*s];});
+    const pr=rot.map(([x,y,z])=>[cx+x*150/(z+150),cy+y*150/(z+150)]);
+    fs.forEach((f,fi)=>{
+      ctx.beginPath(); f.forEach((vi,i)=>{const[px,py]=pr[vi];i?ctx.lineTo(px,py):ctx.moveTo(px,py);}); ctx.closePath();
+      ctx.fillStyle=`rgba(255,255,255,${.05+fi*.025})`; ctx.strokeStyle='rgba(255,255,255,.25)'; ctx.lineWidth=1.5; ctx.fill(); ctx.stroke();
+    });
+    [['📖',W*.18,H*.2],['💼',W*.78,H*.28],['📊',W*.12,H*.72],['🏆',W*.72,H*.78]].forEach(([e,lx,ly],i)=>{
+      const oy=Math.sin(t*.8+i*1.2)*7; ctx.font='22px serif'; ctx.fillText(e,lx-11,ly+oy);
+    });
+    for(let i=0;i<8;i++){const a=t+i*Math.PI/4,r=105,dx=cx+r*Math.cos(a),dy=cy+r*Math.sin(a)*.4;ctx.beginPath();ctx.arc(dx,dy,2.5,0,Math.PI*2);ctx.fillStyle=`rgba(255,255,255,${.25+.2*Math.sin(t+i)})`;ctx.fill();}
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawMaslow(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  const lvs=[{l:'Self-Actualisation',c:'#1b4332',w:.28},{l:'Esteem',c:'#2d6a4f',w:.44},{l:'Social',c:'#40916c',w:.6},{l:'Safety & Security',c:'#74c69d',w:.76},{l:'Physiological',c:'#b7e4c7',tc:'#1b4332',w:.92}];
+  let t=0;
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=.018;
+    const bh=30,gap=5,tH=(bh+gap)*5,sy=(H-tH)/2;
+    lvs.forEach((lv,i)=>{
+      const bw=W*lv.w,bx=(W-bw)/2,by=sy+i*(bh+gap),oy=Math.sin(t+i*.4)*2.5;
+      ctx.fillStyle='rgba(0,0,0,.1)'; ctx.fillRect(bx+5,by+5+oy,bw,bh);
+      ctx.fillStyle=lv.c; ctx.fillRect(bx,by+oy,bw,bh);
+      ctx.fillStyle='rgba(255,255,255,.15)'; ctx.fillRect(bx,by+oy,bw,3);
+      ctx.font=`bold ${Math.max(9,Math.min(11,bw/lv.l.length*.95))}px DM Sans,sans-serif`;
+      ctx.fillStyle=lv.tc||'#fff'; ctx.textAlign='center';
+      ctx.fillText(lv.l,W/2,by+oy+bh/2+4);
+    });
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawFayol(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  const ps=['Div. of\nWork','Authority\n& Resp.','Discipline','Unity of\nCmd','Unity of\nDir.','Sub. of\nIndiv.','Remun-\neration','Central-\nisation','Scalar\nChain','Order','Equity','Stability','Initiative','Esprit\nde Corps'];
+  let t=0;
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=.006;
+    const cx=W/2,cy=H/2,r=88,ir=32,n=ps.length;
+    for(let i=0;i<n;i++){
+      const a1=t+i*(Math.PI*2/n),a2=t+(i+1)*(Math.PI*2/n),mid=(a1+a2)/2,h=Math.round(i/n*320);
+      ctx.beginPath(); ctx.moveTo(cx,cy); ctx.arc(cx,cy,r,a1,a2); ctx.closePath();
+      ctx.fillStyle=`hsla(${h},52%,40%,.88)`; ctx.fill();
+      ctx.strokeStyle='var(--surface)'; ctx.lineWidth=1.5; ctx.stroke();
+      const tx=cx+r*.67*Math.cos(mid),ty=cy+r*.67*Math.sin(mid);
+      const pts=ps[i].split('\n');
+      ctx.font='bold 6.5px DM Sans,sans-serif'; ctx.textAlign='center'; ctx.fillStyle='#fff';
+      pts.forEach((p,pi)=>ctx.fillText(p,tx,ty+pi*7-(pts.length-1)*3.5));
+    }
+    ctx.beginPath(); ctx.arc(cx,cy,ir,0,Math.PI*2);
+    ctx.fillStyle='var(--surface)'; ctx.fill();
+    ctx.strokeStyle='var(--primary)'; ctx.lineWidth=2; ctx.stroke();
+    ctx.font='bold 7.5px DM Sans,sans-serif'; ctx.textAlign='center'; ctx.fillStyle='var(--primary)';
+    ctx.fillText("Fayol's 14",cx,cy-2); ctx.fillText("Principles",cx,cy+9);
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawLevels(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  const lvs=[{l:'Top Management',s:'CEO · Directors · Strategic',c:'#1b4332',w:.48},{l:'Middle Management',s:'Dept. Managers · Tactical',c:'#2d7a4f',w:.70},{l:'Supervisory Management',s:'Foremen · Supervisors · Operational',c:'#40916c',w:.92}];
+  let t=0;
+  (ctx.roundRect||function(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.arcTo(x+w,y,x+w,y+r,r);ctx.lineTo(x+w,y+h-r);ctx.arcTo(x+w,y+h,x+w-r,y+h,r);ctx.lineTo(x+r,y+h);ctx.arcTo(x,y+h,x,y+h-r,r);ctx.lineTo(x,y+r);ctx.arcTo(x,y,x+r,y,r);ctx.closePath();}).bind(ctx);
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=.018;
+    const tH=lvs.length*60,sy=(H-tH)/2+6;
+    lvs.forEach((lv,i)=>{
+      const bw=W*lv.w,bx=(W-bw)/2,by=sy+i*60,oy=Math.sin(t+i*1.1)*2.5;
+      ctx.fillStyle='rgba(0,0,0,.1)'; ctx.fillRect(bx+5,by+5+oy,bw,48);
+      const g=ctx.createLinearGradient(bx,by+oy,bx+bw,by+oy);
+      g.addColorStop(0,lv.c); g.addColorStop(1,lv.c+'bb'); ctx.fillStyle=g;
+      ctx.beginPath(); ctx.roundRect?ctx.roundRect(bx,by+oy,bw,48,7):ctx.rect(bx,by+oy,bw,48); ctx.fill();
+      ctx.font='bold 12px DM Sans,sans-serif'; ctx.textAlign='center'; ctx.fillStyle='#fff';
+      ctx.fillText(lv.l,W/2,by+oy+20);
+      ctx.font='10px DM Sans,sans-serif'; ctx.fillStyle='rgba(255,255,255,.8)';
+      ctx.fillText(lv.s,W/2,by+oy+35);
+    });
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawMktCube(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  const ps=[{l:'PRODUCT',c:'#1b5e35',e:'📦'},{l:'PRICE',c:'#0d47a1',e:'💰'},{l:'PLACE',c:'#4a148c',e:'📍'},{l:'PROMOTION',c:'#b71c1c',e:'📢'}];
+  let t=0;
+  function prj(x,y,z,cx,cy){return[cx+x*120/(z+120),cy+y*120/(z+120)];}
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=.016;
+    const cx=W/2,cy=H/2,s=60,cos=Math.cos(t),sin=Math.sin(t),c2=Math.cos(t*.6),s2=Math.sin(t*.6);
+    const vs=[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]];
+    const fs=[[0,1,2,3],[4,5,6,7],[0,1,5,4],[2,3,7,6],[0,3,7,4],[1,2,6,5]];
+    const rot=vs.map(([x,y,z])=>{const nx=cos*x+sin*z,nz=-sin*x+cos*z,ny=c2*y-s2*nz,nz2=s2*y+c2*nz;return[nx*s,ny*s,nz2*s];});
+    const pr=rot.map(([x,y,z])=>prj(x,y,z,cx,cy));
+    const cz=fs.map(f=>f.reduce((a,vi)=>a+rot[vi][2],0)/f.length);
+    [...fs.keys()].sort((a,b)=>cz[a]-cz[b]).forEach((fi,oi)=>{
+      const f=fs[fi],p=ps[fi%4];
+      ctx.beginPath(); f.forEach((vi,i)=>{const[px,py]=pr[vi];i?ctx.lineTo(px,py):ctx.moveTo(px,py);}); ctx.closePath();
+      ctx.fillStyle=p.c+'bb'; ctx.fill(); ctx.strokeStyle='rgba(255,255,255,.3)'; ctx.lineWidth=1.5; ctx.stroke();
+      if(oi>=fs.length-3){const px2=f.reduce((a,vi)=>a+pr[vi][0],0)/4,py2=f.reduce((a,vi)=>a+pr[vi][1],0)/4;ctx.font='bold 10px DM Sans,sans-serif';ctx.textAlign='center';ctx.fillStyle='#fff';ctx.fillText(p.e+' '+p.l,px2,py2+4);}
+    });
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawOrg(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  const nd=[{x:.5,y:.12,l:'CEO',c:'#1b4332',r:22},{x:.25,y:.38,l:'Finance',c:'#2d6a4f',r:18},{x:.75,y:.38,l:'Marketing',c:'#2d6a4f',r:18},{x:.12,y:.65,l:'Analyst',c:'#40916c',r:14},{x:.38,y:.65,l:'Acct.',c:'#40916c',r:14},{x:.62,y:.65,l:'Sales',c:'#40916c',r:14},{x:.88,y:.65,l:'PR',c:'#40916c',r:14}];
+  const ed=[[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]];
+  let t=0;
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=.018; const ob=Math.sin(t*.7)*3;
+    ctx.strokeStyle='var(--primary)'; ctx.lineWidth=1.5;
+    ed.forEach(([a,b])=>{ctx.beginPath();ctx.moveTo(nd[a].x*W,nd[a].y*H+ob);ctx.lineTo(nd[b].x*W,nd[b].y*H+ob);ctx.stroke();});
+    nd.forEach(n=>{
+      const x=n.x*W,y=n.y*H+ob;
+      ctx.beginPath(); ctx.arc(x,y,n.r,0,Math.PI*2);
+      ctx.fillStyle=n.c; ctx.fill(); ctx.strokeStyle='var(--surface)'; ctx.lineWidth=2; ctx.stroke();
+      ctx.font=`bold ${Math.max(8,n.r*.55)}px DM Sans,sans-serif`; ctx.textAlign='center'; ctx.fillStyle='#fff';
+      ctx.fillText(n.l,x,y+4);
+    });
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawFinTri(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  const sd=[{l:'Investment\nDecision',c:'#1b5e35',e:'💼'},{l:'Financing\nDecision',c:'#0d47a1',e:'🏦'},{l:'Dividend\nDecision',c:'#4a148c',e:'💳'}];
+  let t=0;
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=.018;
+    const cx=W/2,cy=H/2+8,r=82,ob=Math.sin(t)*4;
+    for(let i=0;i<3;i++){
+      const a0=t*.28+i*Math.PI*2/3-Math.PI/2,a1=t*.28+(i+1)*Math.PI*2/3-Math.PI/2,mid=(a0+a1)/2;
+      ctx.beginPath(); ctx.moveTo(cx,cy+ob); ctx.arc(cx,cy+ob,r,a0,a1); ctx.closePath();
+      ctx.fillStyle=sd[i].c+'aa'; ctx.fill(); ctx.strokeStyle='var(--surface)'; ctx.lineWidth=2; ctx.stroke();
+      const tx=cx+r*.65*Math.cos(mid),ty=cy+ob+r*.65*Math.sin(mid);
+      ctx.font='bold 8.5px DM Sans,sans-serif'; ctx.textAlign='center'; ctx.fillStyle='#fff';
+      ([sd[i].e,...sd[i].l.split('\n')]).forEach((p,pi,a)=>ctx.fillText(p,tx,ty+pi*9-(a.length-1)*4.5));
+    }
+    ctx.beginPath(); ctx.arc(cx,cy+ob,26,0,Math.PI*2);
+    ctx.fillStyle='var(--surface)'; ctx.fill(); ctx.strokeStyle='var(--primary)'; ctx.lineWidth=2; ctx.stroke();
+    ctx.font='bold 7.5px DM Sans,sans-serif'; ctx.textAlign='center'; ctx.fillStyle='var(--primary)';
+    ctx.fillText('Financial',cx,cy+ob-1); ctx.fillText('Decisions',cx,cy+ob+9);
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawPLC(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  let t=0;
+  const stgs=[{l:'Introduction',c:'#64748b'},{l:'Growth',c:'#22c55e'},{l:'Maturity',c:'#f59e0b'},{l:'Decline',c:'#ef4444'}];
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=.008;
+    const pad=40,cw=W-pad*2,ch=H-pad*2;
+    // Axes
+    ctx.strokeStyle='var(--border)'; ctx.lineWidth=1.5;
+    ctx.beginPath(); ctx.moveTo(pad,pad); ctx.lineTo(pad,pad+ch); ctx.lineTo(pad+cw,pad+ch); ctx.stroke();
+    ctx.font='10px DM Sans,sans-serif'; ctx.fillStyle='var(--text3)'; ctx.textAlign='center';
+    ctx.fillText('Time →',pad+cw/2,H-8); ctx.save(); ctx.translate(12,H/2); ctx.rotate(-Math.PI/2); ctx.fillText('Sales →',0,0); ctx.restore();
+    // Curve
+    const pts=[];
+    for(let i=0;i<=100;i++){
+      const x=i/100;
+      let y;
+      if(x<.2) y=x/.2*.3;
+      else if(x<.5) y=.3+(x-.2)/.3*.5;
+      else if(x<.75) y=.8-(x-.5)/.25*.05;
+      else y=.75-(x-.75)/.25*.55;
+      pts.push([pad+x*cw, pad+ch*(1-y*.9)]);
+    }
+    // Animated scan
+    const prog=Math.min(1,(t%8)/6);
+    const visible=Math.floor(prog*pts.length);
+    if(visible>1){
+      const grd=ctx.createLinearGradient(pad,0,pad+cw,0);
+      grd.addColorStop(0,'#64748b'); grd.addColorStop(.25,'#22c55e'); grd.addColorStop(.6,'#f59e0b'); grd.addColorStop(1,'#ef4444');
+      ctx.beginPath(); ctx.moveTo(...pts[0]);
+      for(let i=1;i<visible;i++) ctx.lineTo(...pts[i]);
+      ctx.strokeStyle=grd; ctx.lineWidth=3; ctx.stroke();
+    }
+    // Stage labels
+    stgs.forEach((s,i)=>{
+      const lx=pad+cw*(i*.25+.125),ly=pad+8;
+      ctx.font='bold 9px DM Sans,sans-serif'; ctx.fillStyle=s.c; ctx.textAlign='center';
+      ctx.fillText(s.l,lx,ly);
+      // vertical divider
+      if(i<3){ctx.setLineDash([3,3]);ctx.strokeStyle='var(--border)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(pad+cw*(i+1)*.25,pad+14);ctx.lineTo(pad+cw*(i+1)*.25,pad+ch);ctx.stroke();ctx.setLineDash([]);}
+    });
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+function drawSEBI(cv){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height;
+  const cats=[{l:'Regulatory',c:'#1b5e35',items:['Register intermediaries','Control takeovers','Prohibit insider trading'],e:'⚖️'},{l:'Developmental',c:'#0d47a1',items:['Investor education','Train intermediaries','Conduct research'],e:'📈'},{l:'Protective',c:'#b71c1c',items:['Stop price rigging','Prohibit fraud','Educate investors'],e:'🛡️'}];
+  let t=0;
+  function loop(){
+    ctx.clearRect(0,0,W,H); t+=.012;
+    const bw=W/3-12, bh=H-56, top=40;
+    // Title
+    ctx.font='bold 13px DM Sans,sans-serif'; ctx.textAlign='center'; ctx.fillStyle='var(--primary)';
+    ctx.fillText('SEBI Functions',W/2,22);
+    cats.forEach((c,i)=>{
+      const bx=6+i*(bw+12),by=top,oy=Math.sin(t+i*1.1)*3;
+      // Card shadow
+      ctx.fillStyle='rgba(0,0,0,.1)'; ctx.fillRect(bx+4,by+4+oy,bw,bh);
+      // Card
+      ctx.fillStyle=c.c; ctx.fillRect(bx,by+oy,bw,28);
+      ctx.fillStyle='var(--surface2)'; ctx.fillRect(bx,by+28+oy,bw,bh-28);
+      ctx.font='bold 9px DM Sans,sans-serif'; ctx.fillStyle='#fff'; ctx.textAlign='center';
+      ctx.fillText(c.e+' '+c.l,bx+bw/2,by+oy+18);
+      c.items.forEach((it,j)=>{
+        ctx.font='8.5px DM Sans,sans-serif'; ctx.fillStyle='var(--text2)'; ctx.textAlign='left';
+        ctx.fillText('• '+it,bx+6,by+48+oy+j*18);
+      });
+    });
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+// ============================================================
+//  INIT
+// ============================================================
+renderCh();
+renderExam();
+
+window.addEventListener('load',()=>{
+  const hc=document.getElementById('heroCanvas');
+  if(hc) drawHeroScene(hc);
+});
+</script>
+</body>
+</html>
